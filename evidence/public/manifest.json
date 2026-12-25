@@ -1,0 +1,33 @@
+{
+  "case": "deliver-once-20261225",
+  "sourceRevision": "967f796f539a4e26171540db69bff695938d4af2",
+  "network": "BNB Smart Chain 56",
+  "operator": "KYUMIN KIM",
+  "environment": "Static synthetic replay, separate local and public read checks",
+  "node": "v25.9.0",
+  "build": [
+    {
+      "file": "index.html",
+      "sha256": "733366edb2987f9d4ef192c395e7e7aa2e0fc7c9ba9becf34c3b97c721520303"
+    },
+    {
+      "file": "assets/index-C4CxL-UH.css",
+      "sha256": "034eb27e6a89543e630c0caf857398dfc6696696b17517925f06821ba7b65444"
+    },
+    {
+      "file": "assets/index-DS9yqVPR.js",
+      "sha256": "e41f70b34e57013c603a80c47755b6f607bea80a0350d06c313ca6927ec0a500"
+    }
+  ],
+  "commands": [
+    "npm run verify:case",
+    "npm test",
+    "node server/bench.ts",
+    "node server/check.ts"
+  ],
+  "records": [
+    "attestation.json",
+    "performance.json"
+  ],
+  "missing": "No authorized Live API session or mainnet payment. Hardware claim mismatch. No merchant or payer identifiers retained."
+}

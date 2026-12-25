@@ -1,0 +1,43 @@
+{
+  "url": "https://deliver-once-kyuminkim.vercel.app/",
+  "appStatus": "verified",
+  "browser": "159.0.8154.113",
+  "app": [
+    {
+      "checkedAt": "2026-12-25T10:34:33.804Z",
+      "viewport": [
+        1440,
+        900
+      ],
+      "status": "verified",
+      "http": 200,
+      "hardReload": true,
+      "changed": true,
+      "evidenceOpened": true,
+      "faultChanged": true,
+      "restart": true,
+      "pageErrors": [],
+      "networkErrors": [],
+      "overflowAt": [],
+      "captureMode": "Browser timer replay. No protocol latency measured."
+    },
+    {
+      "checkedAt": "2026-12-25T10:34:34.697Z",
+      "viewport": [
+        390,
+        844
+      ],
+      "status": "verified",
+      "http": 200,
+      "hardReload": true,
+      "changed": true,
+      "evidenceOpened": true,
+      "faultChanged": true,
+      "restart": true,
+      "pageErrors": [],
+      "networkErrors": [],
+      "overflowAt": [],
+      "captureMode": "Browser timer replay. No protocol latency measured."
+    }
+  ]
+}

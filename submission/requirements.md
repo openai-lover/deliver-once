@@ -13,3 +13,7 @@ The [platform guide](https://www.hackquest.io/blog/Best-Practices-for-Successful
 Use the linked HackQuest brief for the selected partner. The following checks concern public requirements, not integration results.
 
 - Hinkal requires a working BNB mainnet flow with a supported integration and explanation of visibility. Test environments alone cannot meet this requirement.
+
+## Current evidence
+
+The authorized partner status route remains unverified. No real BNB mainnet checkout was attempted. The public endpoint measurement is distinct from the local settlement model. Before entry, resolve hardware-policy compatibility, verify release provenance, confirm Live access and the official partner terms, obtain transaction-specific authorization and agree on a safe method for restricted receipt review.
