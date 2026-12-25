@@ -17,3 +17,9 @@ Use the linked HackQuest brief for the selected partner. The following checks co
 ## Current evidence
 
 The authorized partner status route remains unverified. No real BNB mainnet checkout was attempted. The public endpoint measurement is distinct from the local settlement model. Before entry, resolve hardware-policy compatibility, verify release provenance, confirm Live access and the official partner terms, obtain transaction-specific authorization and agree on a safe method for restricted receipt review.
+
+## Publication check
+
+[Source](https://github.com/openai-lover/deliver-once) · [Demo](https://deliver-once-kyuminkim.vercel.app/) · [Pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Recorded checks](../deployments/release.json)
+
+Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. The X introduction, account-specific eligibility, linked project and final event confirmation are outstanding.

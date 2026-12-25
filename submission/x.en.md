@@ -1,0 +1,1 @@
+Two deposits can settle once. A second payout can mean an overpayment. Deliver Once shows the difference with a simulated Hinkal checkout and a separate public endpoint check. No live payment was made. https://deliver-once-kyuminkim.vercel.app/

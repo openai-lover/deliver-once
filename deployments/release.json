@@ -1,0 +1,104 @@
+{
+  "sourceCommit": "c52fa49299b1c9a40f5e1ed299898b7ad262fe0c",
+  "repository": "https://github.com/openai-lover/deliver-once",
+  "website": "https://deliver-once-kyuminkim.vercel.app/",
+  "readyUTC": "2026-12-25T10:46:43.786000+00:00",
+  "deploymentId": "dpl_FR9GVKP1tRiXWj6TkAEzzo63DFad",
+  "environment": "Vercel static production demo",
+  "build": [
+    "npm ci --no-fund --no-audit",
+    "npm run build",
+    "cp media/pitch.mp4 media/captions.en.srt media/thumbnail.png dist/"
+  ],
+  "chainWrites": 0,
+  "review": "Manual recreation of the deployment requires the pinned source, not a moving branch.",
+  "publicChecks": {
+    "slug": "deliver-once",
+    "url": "https://deliver-once-kyuminkim.vercel.app/",
+    "browser": "159.0.8154.113",
+    "app": [
+      {
+        "checkedAt": "2026-12-25T10:46:53.778Z",
+        "viewport": [
+          1440,
+          900
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'none'; media-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+        "title": "Deliver Once · A report checkout",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Deliver Once Inspect evidence Two deposits. How many passes? Simulated edge cases • No mainnet payment Replay this order Field notes 01 Field notes / 01 Reading the tide Reading the tide A digital field report Read free sample What the public can see Reader Direct transfer Store Reader Hinkal Store The Hinkal design removes the direct transfer line. Timing and amounts can still give clues. Merchant receipt Simulation Deposits 0 Settled payouts 0 Access passes 0 Review 0 Waiting for settlement The store uses authorized Hinkal records to match each payout. Next step Restart Remove receipt proof",
+        "overflowAt": [],
+        "middle": "Deliver Once Inspect evidence Two deposits. How many passes? Simulated edge cases • No mainnet payment Pause Field notes 01 Field notes / 01 Reading the tide Reading the tide A digital field report Read free sample What the public can see Reader Direct transfer Store Reader Hinkal Store The Hinkal design removes the direct transfer line. Timing and amounts can still give clues. Merchant receipt Simulation Deposits 2 Settled payouts 1 Access passes 1 Review 0 One payout. One pass. Two deposits funded one confirmed credit in this example. Next step Restart Remove receipt proof",
+        "final": "Deliver Once Inspect evidence Two deposits. How many passes? Simulated edge cases • No mainnet payment Replay this order Field notes 01 Field notes / 01 Reading the tide Reading the tide A digital field report Read free sample What the public can see Reader Direct transfer Store Reader Hinkal Store The Hinkal design removes the direct transfer line. Timing and amounts can still give clues. Merchant receipt Simulation Deposits 3 Settled payouts 2 Access passes 1 Review 1 One pass. Review the extra payment. A second full credit needs review. No automatic refund. First step Restart Remove receipt proof",
+        "changed": true,
+        "evidence": "Evidence Close Recorded · Hinkal public endpoint 2026-12-25T10:26:11 UTC. The Google signature and image digest matched. The hardware claim was GCP_AMD_SEV. The reference expected GCP_AMD_SEV_SNP. The check stayed on hold. BNB mainnet · Evidence pending No Live key or approved payment. No quote, payout or actual customer data appears in this demonstration. Local simulation · Merchant checks Match the quote, chain, token, payout and one final transfer to the store. Count several inputs settled together once. Track excess refunds separately. A signed device challenge protects first access and reopening. The provider and store can still see order information. Recompute with npm run verify:case.",
+        "evidenceOpened": true,
+        "fault": "Deliver Once Inspect evidence Two deposits. How many passes? Simulated edge cases • No mainnet payment Replay this order Field notes 01 Field notes / 01 Reading the tide Reading the tide A digital field report Read free sample What the public can see Reader Direct transfer Store Reader Hinkal Store The Hinkal design removes the direct transfer line. Timing and amounts can still give clues. Merchant receipt Simulation Deposits 2 Settled payouts 0 Access passes 0 Review 0 No receipt. No pass. A paid-out status alone cannot confirm what the store received. First step Restart Restore receipt proof",
+        "faultChanged": true,
+        "restart": true
+      },
+      {
+        "checkedAt": "2026-12-25T10:46:55.521Z",
+        "viewport": [
+          390,
+          844
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'none'; media-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+        "title": "Deliver Once · A report checkout",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Deliver Once Inspect evidence Two deposits. How many passes? Simulated edge cases • No mainnet payment Replay this order Field notes 01 Reading the tide Reading the tide A digital field report Read free sample What the public can see Reader Direct transfer Store Reader Hinkal Store The Hinkal design removes the direct transfer line. Timing and amounts can still give clues. Merchant receipt Simulation Deposits 0 Settled payouts 0 Access passes 0 Review 0 Waiting for settlement The store uses authorized Hinkal records to match each payout. Next step Restart Remove receipt proof",
+        "overflowAt": [],
+        "middle": "Deliver Once Inspect evidence Two deposits. How many passes? Simulated edge cases • No mainnet payment Pause Field notes 01 Reading the tide Reading the tide A digital field report Read free sample What the public can see Reader Direct transfer Store Reader Hinkal Store The Hinkal design removes the direct transfer line. Timing and amounts can still give clues. Merchant receipt Simulation Deposits 2 Settled payouts 1 Access passes 1 Review 0 One payout. One pass. Two deposits funded one confirmed credit in this example. Next step Restart Remove receipt proof",
+        "final": "Deliver Once Inspect evidence Two deposits. How many passes? Simulated edge cases • No mainnet payment Replay this order Field notes 01 Reading the tide Reading the tide A digital field report Read free sample What the public can see Reader Direct transfer Store Reader Hinkal Store The Hinkal design removes the direct transfer line. Timing and amounts can still give clues. Merchant receipt Simulation Deposits 3 Settled payouts 2 Access passes 1 Review 1 One pass. Review the extra payment. A second full credit needs review. No automatic refund. First step Restart Remove receipt proof",
+        "changed": true,
+        "evidence": "Evidence Close Recorded · Hinkal public endpoint 2026-12-25T10:26:11 UTC. The Google signature and image digest matched. The hardware claim was GCP_AMD_SEV. The reference expected GCP_AMD_SEV_SNP. The check stayed on hold. BNB mainnet · Evidence pending No Live key or approved payment. No quote, payout or actual customer data appears in this demonstration. Local simulation · Merchant checks Match the quote, chain, token, payout and one final transfer to the store. Count several inputs settled together once. Track excess refunds separately. A signed device challenge protects first access and reopening. The provider and store can still see order information. Recompute with npm run verify:case.",
+        "evidenceOpened": true,
+        "fault": "Deliver Once Inspect evidence Two deposits. How many passes? Simulated edge cases • No mainnet payment Replay this order Field notes 01 Reading the tide Reading the tide A digital field report Read free sample What the public can see Reader Direct transfer Store Reader Hinkal Store The Hinkal design removes the direct transfer line. Timing and amounts can still give clues. Merchant receipt Simulation Deposits 2 Settled payouts 0 Access passes 0 Review 0 No receipt. No pass. A paid-out status alone cannot confirm what the store received. First step Restart Restore receipt proof",
+        "faultChanged": true,
+        "restart": true
+      }
+    ],
+    "appStatus": "verified",
+    "video": {
+      "url": "https://deliver-once-kyuminkim.vercel.app/pitch.mp4",
+      "checkedAt": "2026-12-25T10:46:56.438Z",
+      "status": "verified",
+      "http": 200,
+      "mime": "video/mp4",
+      "length": 5505523,
+      "expectedDuration": 135,
+      "localSha256": "42b177ee46a348457177b0caf2ea3f6784e38b858e8ae4878d113c45ace0f9be",
+      "remoteSha256": "42b177ee46a348457177b0caf2ea3f6784e38b858e8ae4878d113c45ace0f9be",
+      "matchesLocal": true,
+      "directHttp": 200,
+      "duration": 135,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "end": 135,
+      "played": [
+        0,
+        135
+      ],
+      "decoded": 4050,
+      "dropped": 2984,
+      "ended": true,
+      "method": "Signed-out Chrome. Muted 8× playback to ended. Remote SHA-256 checked against the locally reviewed encode when available."
+    }
+  }
+}

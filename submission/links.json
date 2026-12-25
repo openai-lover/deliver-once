@@ -1,1 +1,6 @@
-{"codebase":null,"app":null,"xPost":null,"video":null}
+{
+  "codebase": "https://github.com/openai-lover/deliver-once",
+  "app": "https://deliver-once-kyuminkim.vercel.app/",
+  "xPost": null,
+  "video": "https://deliver-once-kyuminkim.vercel.app/pitch.mp4"
+}

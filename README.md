@@ -1,5 +1,7 @@
 # Deliver Once
 
+[Interactive demo](https://deliver-once-kyuminkim.vercel.app/) · [English pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/deliver-once/blob/c52fa49299b1c9a40f5e1ed299898b7ad262fe0c/server/hinkal.ts) · [Release checks](deployments/release.json)
+
 **Two deposits can settle once.** A digital report shop needs to distinguish combined deposits, duplicate status checks and separate overpayments while limiting the public link between a reader and a merchant.
 
 [Replay the order](https://deliver-once-kyuminkim.vercel.app/) · [Pitch and publication status](submission/links.json) · [Pinned Hinkal client](https://github.com/openai-lover/deliver-once/blob/967f796f539a4e26171540db69bff695938d4af2/server/hinkal.ts) · [Attestation result](evidence/public/attestation.json)
@@ -58,3 +60,9 @@ A 20-worker test exercises SQLite concurrency and restart. Device replay, wrong-
 Before handling real money, implement an authenticated merchant deployment and secure key storage, validate independently controlled refund and payout destinations, confirm regional and fee requirements with the provider, and reconcile one explicitly approved mainnet order with restricted evidence. A standard payment processor can also prevent duplicate delivery. This demonstration separates that store function from Hinkal's payment route.
 
 **Credits.** KYUMIN KIM, with Codex assistance for engineering, synthetic testing, English copy, original cover design and media preparation. [Prior work](PREEXISTING.md). Original project material is available for review. No separate open-source license has been granted for that material. Dependency licenses remain in effect, including [viem](https://github.com/wevm/viem) under MIT. The cover and field notes were made for this demo.
+
+## Reproducibility
+
+[Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
+
+The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.

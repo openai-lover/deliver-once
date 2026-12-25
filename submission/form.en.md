@@ -11,6 +11,8 @@ Compare the direct and Hinkal paths, replay the split order, then remove its rec
 
 The payment provider and merchant can observe order information. Timing and public amounts can still identify related activity. Codex assisted with development, validation, English materials and media. Original work is available for judging with dependency licenses retained.
 
-## X draft
+## Review links
 
-Two deposits can settle once. A second payout can mean an overpayment. Deliver Once shows the difference with a simulated Hinkal checkout and a separate public endpoint check. No live payment was made. https://deliver-once-kyuminkim.vercel.app/
+[Website](https://deliver-once-kyuminkim.vercel.app/) · [Pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Source](https://github.com/openai-lover/deliver-once) · [Verification](https://github.com/openai-lover/deliver-once/blob/main/submission/requirements.md)
+
+English copy prepared for review. Check the authenticated form before submitting. OpenAI tools assisted with development and media. No final event registration or acceptance is asserted.
