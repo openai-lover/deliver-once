@@ -1,8 +1,8 @@
-# Account check · BLOCKED
+# Account check · SUBMITTED
 
 2026-12-25 UTC · [Website](https://deliver-once-kyuminkim.vercel.app/) · [Pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420854833787235) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
-HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+[Deliver Once](https://www.hackquest.io/ko/projects/Deliver-Once) received a submission success message for Hinkal in BNB Privacy Hackathon on 25 December 2026 at 13:15 UTC. The refreshed dashboard listed this submission. We reopened the entry and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 
 Signed publisher and API responses verified. All 49 token decimal checks matched. The hardware claim differs from the required value. Live payments remain disabled. [Public route checks](../evidence/public/public-route.md).
 

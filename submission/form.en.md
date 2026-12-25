@@ -2,7 +2,7 @@
 
 ## HackQuest entry fields
 
-BNB Privacy Hackathon · BLOCKED · 2026-12-25 UTC
+BNB Privacy Hackathon · SUBMITTED · 2026-12-25 UTC
 
 Project — Deliver Once
 
@@ -18,9 +18,19 @@ Video pitch URL — https://deliver-once-kyuminkim.vercel.app/pitch.mp4
 
 Custom Track — Hinkal
 
-HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+[Deliver Once](https://www.hackquest.io/ko/projects/Deliver-Once) received a submission success message for Hinkal in BNB Privacy Hackathon on 25 December 2026 at 13:15 UTC. The refreshed dashboard listed this submission. We reopened the entry and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 
 Signed publisher and API responses verified. All 49 token decimal checks matched. The hardware claim differs from the required value. Live payments remain disabled. [Public route checks](../evidence/public/public-route.md).
+
+## Saved project profile
+
+Two deposits may settle once. A second payout can be an overpayment. Deliver Once tests which merchant event should unlock a report.
+
+Replay a split order and compare duplicate notifications with an additional payout. The simulated Hinkal checkout issues one entitlement. Remove the receipt and access stays locked. A second payout triggers review. A merchant or operator can still observe order details.
+
+The public checks verified a signed release, signed API responses and 49 token decimal values on BNB Chain. The attested hardware claim differed from the expected value, so live payment remains disabled. No live Hinkal transaction or production payment was made. All checkout events are synthetic.
+
+KYUMIN KIM is the solo builder of Deliver Once. I designed the use case and used OpenAI Codex for implementation, tests and English demo production.
 
 ## Supporting project description
 
@@ -31,7 +41,7 @@ KYUMIN KIM · Solo project
 
 A report shop can receive multiple deposits in one payout. Deliver Once checks whether a second notification is a duplicate or a new merchant credit. The local example issues a single order right and opens one review when a second full payment arrives.
 
-Compare the direct and Hinkal paths, replay the split order, then remove its receipt evidence. The public checkout uses synthetic inputs. The Hinkal public attestation endpoint was queried separately. Its hardware claim differed from the reference, so this client paused. A Live partner key and a confirmed BNB mainnet payment remain unavailable. This draft does not meet the required working mainnet flow.
+Compare the direct and Hinkal paths, replay the split order, then remove its receipt evidence. The public checkout uses synthetic inputs. The Hinkal public attestation endpoint was queried separately. Its hardware claim differed from the reference, so this client paused. A Live partner key and a confirmed BNB mainnet payment remain unavailable. This demonstration does not meet the required working mainnet flow.
 
 The payment provider and merchant can observe order information. Timing and public amounts can still identify related activity. Codex assisted with development, validation, English materials and media. Original work is available for judging with dependency licenses retained.
 
