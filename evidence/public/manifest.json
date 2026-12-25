@@ -29,5 +29,17 @@
     "attestation.json",
     "performance.json"
   ],
-  "missing": "No authorized Live API session or mainnet payment. Hardware claim mismatch. No merchant or payer identifiers retained."
+  "missing": "No authorized Live API session or mainnet payment. Hardware claim mismatch. No merchant or payer identifiers retained.",
+  "recordScope": "The source revision and web build hashes describe the original demo. Later evidence is listed separately.",
+  "followUp": {
+    "records": [
+      "public-route.json",
+      "catalog.json"
+    ],
+    "commands": [
+      "node server/public-route.mjs",
+      "node server/catalog.ts"
+    ],
+    "scope": "Signed release and public catalog verified separately. Hardware mismatch remains. No Live key or payment."
+  }
 }

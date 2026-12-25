@@ -12,3 +12,7 @@ The first 20-worker test failed with a locked database while setting journal mod
 | Usability | 25% | 5 | 7 |
 
 The internal score changed from 40 to 57.5 out of 100. These weights are unofficial. Not tested with users. The next critical step is provider and hardware clarification followed by a securely authorized mainnet test. No business-level safety guarantee follows from the local exercises.
+
+## Follow-up verification
+
+The [signed release and catalog check](../evidence/public/public-route.md) verified publication provenance and rejected altered inputs. The API still reported a hardware claim outside the configured policy. All 49 ERC-20 entries matched the saved catalog precision at block 141398253. The new tests reject duplicate or malformed assets, the wrong host, a different chain and incomplete check records. We retained the payment hold and the original review score. There is no live partner quote or verified payout.

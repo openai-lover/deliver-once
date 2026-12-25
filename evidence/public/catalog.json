@@ -1,0 +1,14 @@
+{
+  "chain": 56,
+  "observedAt": "2026-12-25T11:11:17.065Z",
+  "finalizedHeight": 141398253,
+  "finalizedHash": "0x317f15598f1f1cb8d30f0399b1e15b94be65417702f0c61a2c4f977dd21d54fe",
+  "sourceSha256": "4a876e133eaf4b7d43b51228d4e6c0a2241ffd2aa994e89be79304b14a41bf7d",
+  "sourceObservedAt": "2026-12-25T11:10:39.635Z",
+  "contracts": 49,
+  "matched": 49,
+  "issues": [],
+  "ms": 402.057375,
+  "scope": "Hinkal catalog contracts on BSC checked with decimals() at a finalized height. Native BNB excluded. No partner support or settlement inferred.",
+  "reproduce": "node server/catalog.ts"
+}

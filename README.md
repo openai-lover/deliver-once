@@ -29,15 +29,25 @@ The read-only verifier recomputes the local case from integer inputs and compare
 
 ### Public Hinkal endpoint
 
+The [original observation](evidence/public/attestation.json) at 10:26 UTC on December 25, 2026, checked the Google signature, freshness and release digest. The hardware claim was GCP_AMD_SEV. [Hinkal's guide](https://hinkal.io/docs/hinkal-api-description-attestation) names GCP_AMD_SEV_SNP. [Google's current claim reference](https://docs.cloud.google.com/confidential-computing/confidential-space/docs/reference/token-claims) lists GCP_AMD_SEV and omits that SNP string. The client keeps the exact-match requirement until the discrepancy is resolved. This observation alone cannot determine the physical configuration or establish a security issue.
+
+A [later verification](evidence/public/public-route.md) at 11:10 UTC checked the signed production digest and build commit with Sigstore, the expected GitHub Actions workflow and the signed Rekor entry. The running instance reported the same digest. Its attested P-256 key validated the nonce-bound bodies of three public GET requests. Modified bodies and a changed release artifact failed verification. The hardware check still returned a hold.
+
+The [signed catalog observation](evidence/public/public-route.json) listed chain 56 and 50 BNB entries. Excluding native BNB, [49 of 49 token contracts](evidence/public/catalog.json) returned matching decimal precision at finalized block 141398253. The general catalog cannot establish partner availability for a particular order.
+
+Run these independently with Node 25.9.0 and npm 11.12.1. The release reader uses Sigstore 4.1.0 bundled with that npm release. The first two commands return a nonzero status on a hardware mismatch. The third reads the saved catalog and compares it with the current finalized chain.
+
 ```sh
 node server/check.ts
+node server/public-route.mjs
+node server/catalog.ts
 ```
 
-This live read does not require a partner key. It binds a fresh nonce to the public enclave response, verifies a Google RS256 signature from the published key set, checks the attested P-256 key, environment claims, time and digest from [the production release](https://github.com/Hinkal-Protocol/Hinkal-API-Enclave/tree/main/production). On December 25, 2026 at 10:26:11 UTC, the response reported GCP_AMD_SEV where [the reference](https://hinkal.io/docs/hinkal-api-description-attestation) described GCP_AMD_SEV_SNP. The program returned a nonzero exit as designed. The signed image provenance bundle was not independently verified. A hardware-policy mismatch is a reason to pause this client, not a finding about the security of the service. The [saved observation](evidence/public/attestation.json) omits the JWT and instance key. Repeating the check observes the current deployment.
+No partner key is needed for these checks. The records omit raw JWTs and instance keys. A new service release, an unavailable trust root or network failure can prevent reproduction.
 
 ### Partner integration boundary
 
-The [official partner address guide](https://hinkal.io/docs/hinkal-api-description-partner-transfer-address) and [key requirements](https://hinkal.io/docs/hinkal-partner-api-keys) specify a server-only Live secret. The adapter checks a release pin and attestation before a preview-only POST to /partner/transfer-quote or a GET to /partner/transfer-address/status for an existing, authorized quote. The transport uses the fixed API host, refuses redirects and checks the signed response and nonce. It also checks a signature over the ordered quote fields. Actual partner response compatibility, key rotation, token support, minimums, fees, regional eligibility, screening, terms and transaction latency remain unverified. Do not supply operational keys until the independent release and hardware reviews are complete.
+The [official partner address guide](https://hinkal.io/docs/hinkal-api-description-partner-transfer-address) and [key requirements](https://hinkal.io/docs/hinkal-partner-api-keys) specify a server-only Live secret. The adapter checks a release pin and attestation before a preview-only POST to /partner/transfer-quote or a GET to /partner/transfer-address/status for an existing, authorized quote. The transport uses the fixed API host, refuses redirects and checks the signed response and nonce. It also checks a signature over the ordered quote fields. Actual partner response compatibility, key rotation, partner-specific token support, minimums, fees, regional eligibility, screening, terms and transaction latency remain unverified. Keep partner credentials out of this demo. Resolve the hardware discrepancy and verify the current release before a private integration.
 
 An operator would configure the private environment described in .env.example only on the merchant server. The adapter restricts the case to BNB Smart Chain 56 and the same allowlisted ERC-20 on both sides, with the receive-exact mode and one merchant-selected integer net amount. Existing signed terms must agree with the stored order. The operator must separately verify the selected asset, decimals, shop, safe refund destination and fees. No real address creation, signing for funds, recovery or automatic refund function is exposed.
 
@@ -59,7 +69,7 @@ A 20-worker test exercises SQLite concurrency and restart. Device replay, wrong-
 
 Before handling real money, implement an authenticated merchant deployment and secure key storage, validate independently controlled refund and payout destinations, confirm regional and fee requirements with the provider, and reconcile one explicitly approved mainnet order with restricted evidence. A standard payment processor can also prevent duplicate delivery. This demonstration separates that store function from Hinkal's payment route.
 
-**Credits.** KYUMIN KIM, with Codex assistance for engineering, synthetic testing, English copy, original cover design and media preparation. [Prior work](PREEXISTING.md). Original project material is available for review. No separate open-source license has been granted for that material. Dependency licenses remain in effect, including [viem](https://github.com/wevm/viem) under MIT. The cover and field notes were made for this demo.
+**Credits.** KYUMIN KIM, with Codex assistance for engineering, synthetic testing, English copy, original cover design and media preparation. [Prior work](PREEXISTING.md). Original project material is available for review. No separate open-source license has been granted for that material. Dependency licenses remain in effect, including [viem](https://github.com/wevm/viem) under MIT and [Sigstore JS](https://github.com/sigstore/sigstore-js) under Apache-2.0. The cover and field notes were made for this demo.
 
 ## Reproducibility
 

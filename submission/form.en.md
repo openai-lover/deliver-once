@@ -1,5 +1,29 @@
 # Deliver Once
 
+## HackQuest entry fields
+
+BNB Privacy Hackathon · BLOCKED · 2026-12-25 UTC
+
+Project — Deliver Once
+
+Prize track — Hinkal
+
+Codebase URL — https://github.com/openai-lover/deliver-once
+
+App website URL — https://deliver-once-kyuminkim.vercel.app/
+
+URL of your X post introducing the product — https://x.com/bakincoin/status/2136420854833787235
+
+Video pitch URL — https://deliver-once-kyuminkim.vercel.app/pitch.mp4
+
+Custom Track — Hinkal
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+Signed publisher and API responses verified. All 49 token decimal checks matched. The hardware claim differs from the required value. Live payments remain disabled. [Public route checks](../evidence/public/public-route.md).
+
+## Supporting project description
+
 Hinkal · Private Transactions on BNB Chain  
 KYUMIN KIM · Solo project
 
@@ -15,4 +39,4 @@ The payment provider and merchant can observe order information. Timing and publ
 
 [Website](https://deliver-once-kyuminkim.vercel.app/) · [Pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Source](https://github.com/openai-lover/deliver-once) · [Verification](https://github.com/openai-lover/deliver-once/blob/main/submission/requirements.md)
 
-English copy prepared for review. Check the authenticated form before submitting. OpenAI tools assisted with development and media. No final event registration or acceptance is asserted.
+OpenAI tools assisted with implementation and media.

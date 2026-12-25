@@ -1,10 +1,17 @@
-# BLOCKED · Demo published
+# BLOCKED · Deliver Once
 
-Latest verified public revision [c52fa49299](https://github.com/openai-lover/deliver-once/commit/c52fa49299b1c9a40f5e1ed299898b7ad262fe0c) · [App](https://deliver-once-kyuminkim.vercel.app/) · [Video](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Public checks](deployments/release.json)
+2026-12-25 UTC · Hinkal · KYUMIN KIM
 
-The signed-out demo and video checks passed on 2026-12-25 UTC. No confirmed X post, event registration, team selection or final submission receipt. Deadline in the published schedule is 2027-01-15 23:59 UTC. Check [requirements](submission/requirements.md) and [link status](submission/links.json) before any external action. Preserve any existing entry.
+[Website](https://deliver-once-kyuminkim.vercel.app/) · [Pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420854833787235) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+Signed publisher and API responses verified. All 49 token decimal checks matched. The hardware claim differs from the required value. Live payments remain disabled. [Public route checks](../evidence/public/public-route.md).
+
+See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 
 ## Earlier development notes
+
 
 2026-12-25 10:37 UTC. The public read-only application was checked in signed-out Chrome on desktop and mobile. The stated submission window ends 2027-01-15 23:59 UTC. No final submission receipt.
 
