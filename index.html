@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f4f0e6"><title>Deliver Once · A report checkout</title></head>
+<body>
+<header><div class="brand"><svg width="33" height="31" viewBox="0 0 34 31" aria-hidden="true"><path fill="currentColor" d="M1 8 17 0l16 8v15l-16 8-16-8z"/><path fill="none" stroke="#f4f0e6" stroke-width="2" d="M1 8l16 8 16-8M17 16v15M9 4l16 8v5"/></svg>Deliver Once</div>
+<button data-evidence>Inspect evidence</button></header>
+<main>
+<div class="intro"><div><h1>Two deposits. How many passes?</h1><p>Simulated edge cases <span>•</span> No mainnet payment</p></div>
+<button data-run>Replay this order</button></div>
+<div class="desk">
+<section class="routes" aria-label="Public payment paths">
+<div class="book-row">
+<button class="book" aria-label="Open the free sample report">
+<div class="inside">Field notes<br><em>01</em></div>
+<div class="cover"><small>Field notes &nbsp; / &nbsp; 01</small><strong>Reading<br>the tide</strong><svg viewBox="0 0 160 86" aria-hidden="true"></svg></div>
+</button>
+<div><h2>Reading the tide</h2><p>A digital field report</p><button class="sample">Read free sample</button></div>
+</div>
+<h3>What the public can see</h3>
+<div class="route"><span>Reader</span><div class="track"><b>Direct transfer</b></div><span>Store</span></div>
+<div class="route private"><span>Reader</span><div class="track"><b>Hinkal</b></div><span>Store</span></div>
+<p class="fine">The Hinkal design removes the direct transfer line. Timing and amounts can still give clues.</p>
+</section>
+<section class="receipt" aria-label="Simulated merchant receipt">
+<div class="bill"><h2>Merchant receipt</h2><small>Simulation</small></div>
+<dl><div><dt>Deposits</dt><dd>0</dd></div><div><dt>Settled payouts</dt><dd>0</dd></div><div><dt>Access passes</dt><dd>0</dd></div><div class="review"><dt>Review</dt><dd>0</dd></div></dl>
+<div class="outcome" aria-live="polite"><h3></h3><p></p></div>
+</section></div>
+<footer><div><button data-next>Next step</button><button data-restart>Restart</button></div><button data-fault>Remove receipt proof</button></footer>
+</main>
+<dialog class="evidence"><div class="bill"><h2>Evidence</h2><button data-close>Close</button></div><div id="evidence"></div></dialog>
+<dialog class="report"><div class="bill"><h2>Reading the tide</h2><button id="done">Close</button></div>
+<p>Free field notes, issue 01</p><h3>Follow the waterline</h3><p>Choose a fixed detail beside the water, such as a painted stripe on a pier. From dry land, sketch the waterline against it. Return later to sketch it again. The gap shows how far the level has moved between visits.</p>
+<h3>Keep a second record</h3><p>Write down the local time, wind direction and wave conditions. A passing wake can move the waterline for an instant. Compare several observations before drawing a conclusion.</p></dialog>
+<script type="module" src="/src/main.ts"></script>
+</body></html>

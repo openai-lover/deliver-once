@@ -1,0 +1,91 @@
+:root{background:#f4f0e6;color:#252821;font:16px "Avenir Next","Trebuchet MS",sans-serif;--red:#ab3f2d;--green:#3f5849;--side:#615f54;--rule:#c1bda9}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1080px,91%)}
+header,.intro,.bill,footer,.book-row,.brand,dl div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:16px 0;border-bottom:1px solid var(--rule)}
+.brand{font:700 25px Georgia,serif;letter-spacing:-1px}
+button{font:inherit;font-size:15px;font-weight:600;color:inherit;background:none;border:1px solid #9b9989;padding:9px 16px;min-height:44px;cursor:pointer;border-radius:6px}
+button:hover{border-color:#383a32;background:#e7e4d8}
+button:focus-visible{outline:3px solid #476c99;outline-offset:4px}
+.intro{margin:24px 0 22px}
+h1,h2,h3,p,dd,dl{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.04em}
+h1{font-size:clamp(31px,3.35vw,49px)}
+h2{font-size:30px}
+h3{font-size:18px}
+p{margin-top:5px;color:var(--side);line-height:1.44}
+.intro span{padding:0 6px}
+[data-run]{background:#252821;color:#fffef8;padding:15px 22px;min-width:202px;font-size:17px;border:0}
+[data-run]:hover{background:var(--green)}
+.desk{display:grid;grid-template-columns:1fr .96fr;gap:6%;align-items:center}
+.routes{padding:9px 0}
+.book-row{justify-content:flex-start;gap:28px;padding-bottom:22px;border-bottom:1px solid var(--rule);margin-bottom:18px}
+.book{position:relative;padding:0;display:block;isolation:isolate;width:126px;height:164px;flex-shrink:0;border:0;border-radius:1px;background:#fffdf4;color:var(--green);box-shadow:3px 5px 11px #54463231;perspective:750px;transform:rotate(-3deg);text-align:left}
+.inside,.cover{position:absolute;inset:0;overflow:hidden;padding:12px}
+.inside{background:#fffcf1;text-align:right;font:15px Georgia}
+.inside em{display:block;font-size:55px;margin-top:20px}
+.cover{transform-origin:left center;background:linear-gradient(90deg,#243829,#516f57 4%,#334d3e 7%,var(--green) 9%);color:#fcf8ea;transition:transform 1s;padding-left:17px;box-shadow:2px 1px 5px #0002}
+.cover small{font-size:10px}
+.cover strong{display:block;font:24px/1 Georgia;margin-top:11px;letter-spacing:-1px}
+.cover svg{position:absolute;left:0;right:0;bottom:0;width:100%;fill:none;stroke:#e6cb95;stroke-width:1.5}
+.granted .cover{transform:rotateY(-66deg)}
+.sample{padding:0;text-decoration:underline;text-underline-offset:5px;border:0;color:var(--green)}
+.sample:hover{background:none;color:#141c16}
+.route{display:grid;grid-template-columns:60px auto 60px;align-items:center;gap:7px;font-weight:600;margin-top:14px}
+.route span:last-child{text-align:right}
+.track{text-align:center;position:relative;z-index:0}
+.track:before,.track:after{content:'';display:block;position:absolute;background:var(--side);top:50%;height:2px;width:52%;z-index:-1}
+.track:before{left:0}
+.track:after{right:0}
+.track b{font-size:14px;padding:3px 10px;background:#f4f0e6}
+.private .track:before,.private .track:after{width:29%;background:repeating-linear-gradient(90deg,var(--green) 0 4px,transparent 4px 8px)}
+.private .track b{background:var(--green);color:white;border-radius:4px}
+.fine{font-size:14px;margin-top:16px;max-width:54ch}
+.receipt{position:relative;background:#fffdf7;padding:26px 34px;box-shadow:0 14px 27px #4e493817}
+.receipt:before,.receipt:after{content:'';position:absolute;left:0;right:0;height:7px;background:linear-gradient(45deg,transparent 48%,#fffdf7 50%),linear-gradient(-45deg,transparent 48%,#fffdf7 50%);background-size:14px 14px}
+.receipt:before{top:-7px;transform:rotate(180deg)}
+.receipt:after{bottom:-7px}
+.bill small{font-size:14px;color:var(--side)}
+dl{border-block:1px dashed var(--rule);margin:18px 0;padding:11px 0}
+dl div{font-size:18px;min-height:44px}
+dd{font-size:32px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.outcome{min-height:80px;color:var(--green)}
+.outcome h3{font-size:20px;letter-spacing:-.4px}
+.warning .review,.warning h3{color:var(--red)}
+footer{padding:19px 0;margin-top:20px;border-top:1px solid var(--rule)}
+footer div{display:flex;gap:8px}
+dialog{border:1px solid var(--rule);background:#fffdf7;color:#252821;border-radius:3px;padding:28px;width:min(650px,92vw);box-shadow:0 15px 64px #20191020}
+dialog::backdrop{background:#2c2a21a0}
+dialog h3{margin-top:18px;color:var(--green)}
+code{font-size:14px;overflow-wrap:anywhere}
+@media(max-width:760px){
+ body{width:92%}
+ header{padding:9px 0}
+ .brand{font-size:20px;gap:7px}
+ .brand svg{width:24px}
+ .intro{display:block;margin:13px 0 0}
+ h1{font-size:28px}
+ .intro p,p{font-size:14px}
+ [data-run]{margin-top:10px;width:100%;padding:10px}
+ .desk{display:flex;flex-direction:column-reverse;gap:14px;margin-top:17px}
+ .receipt,.routes{width:100%}
+ .receipt{padding:14px 17px}
+ h2{font-size:24px}
+ h3,.outcome h3{font-size:16px}
+ dl{margin:10px 0;padding:4px 0}
+ dl div{font-size:15px;min-height:28px}
+ dd{font-size:22px}
+ .outcome{min-height:68px}
+ .routes{display:flex;flex-direction:column}
+ .book-row{order:2;margin:15px 0 0;border-block:1px solid var(--rule);padding:13px 0;gap:20px}
+ .book{width:75px;height:95px}
+ .cover{padding:4px 7px}
+ .cover small{display:none}
+ .cover strong{font-size:16px;margin-top:5px}
+ .route{margin-top:9px;font-size:14px}
+ .fine{margin-top:9px}
+ footer{margin:0;padding:6px 0 16px;border:none;flex-wrap:wrap}
+ button{font-size:14px;padding:8px 11px}
+ dialog{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

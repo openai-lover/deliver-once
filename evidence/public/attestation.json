@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-25T10:26:11.748Z",
+  "service": "api.hinkal.io/attestation",
+  "livePartnerKeyAvailable": false,
+  "payment": "not attempted",
+  "scope": "Public endpoint only. Release bundle provenance and partner access remain unverified.",
+  "checks": {
+    "nonce": true,
+    "issuer": true,
+    "audience": true,
+    "key": true,
+    "fresh": true,
+    "hardware": false,
+    "boot": true,
+    "debug": true,
+    "digest": true
+  },
+  "imageDigest": "sha256:e703a513ef84260ac5fb95cab8d2f4fda1375aad1f1d334324e5f71c01fe8c21",
+  "hardwareReported": "GCP_AMD_SEV",
+  "hardwareExpected": "GCP_AMD_SEV_SNP",
+  "error": "Attestation checks failed: hardware",
+  "ms": 1710.898583
+}
