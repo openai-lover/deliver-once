@@ -1,0 +1,129 @@
+1
+00:00:00,000 --> 00:00:04,000
+A direct transfer links
+the reader and the store.
+
+2
+00:00:04,000 --> 00:00:08,000
+This simulation shows how Hinkal
+separates the two wallets.
+
+3
+00:00:08,000 --> 00:00:13,000
+Our reader makes two deposits
+toward a single report order.
+
+4
+00:00:13,000 --> 00:00:17,000
+They settle together. The
+store issues one access pass.
+
+5
+00:00:17,000 --> 00:00:22,000
+Now the store checks the exact
+same payment record again.
+
+6
+00:00:22,000 --> 00:00:27,000
+Watch the receipt. All four
+totals stay exactly the same.
+
+7
+00:00:27,000 --> 00:00:32,000
+A third deposit funds a second
+full payout to the store.
+
+8
+00:00:32,000 --> 00:00:38,000
+The merchant now has two
+credits against one order.
+
+9
+00:00:38,000 --> 00:00:45,000
+We open an overpayment review
+and keep just one access pass.
+
+10
+00:00:45,000 --> 00:00:50,000
+Here is a separate check against
+the public Hinkal endpoint.
+
+11
+00:00:50,000 --> 00:00:55,000
+We verified the Google signature
+and compared the image digest.
+
+12
+00:00:55,000 --> 00:01:00,000
+The hardware claim differed from
+the reference, so we stopped.
+
+13
+00:01:00,000 --> 00:01:05,000
+We had no live partner key
+and made no mainnet payment.
+
+14
+00:01:05,000 --> 00:01:11,000
+In the simulation, remove the
+receipt that proves the credit.
+
+15
+00:01:11,000 --> 00:01:16,000
+The deposits are still visible,
+yet access stays closed.
+
+16
+00:01:16,000 --> 00:01:21,000
+Restore the receipt and one
+matched payout grants a pass.
+
+17
+00:01:21,000 --> 00:01:26,000
+The store counts confirmed credits,
+even when status updates repeat.
+
+18
+00:01:26,000 --> 00:01:32,000
+Returning excess funds does not
+create a second merchant payout.
+
+19
+00:01:32,000 --> 00:01:37,000
+This example does include a
+second full credit to the store.
+
+20
+00:01:37,000 --> 00:01:42,000
+That is why the review count rises
+while access stays unchanged.
+
+21
+00:01:42,000 --> 00:01:48,000
+A separate device key protects
+each order in our local ledger.
+
+22
+00:01:48,000 --> 00:01:54,000
+Knowing the order number alone
+cannot unlock the report.
+
+23
+00:01:54,000 --> 00:01:59,000
+The merchant and the provider can
+still observe payment details.
+
+24
+00:01:59,000 --> 00:02:05,000
+Hinkal handles the payment
+route. The shop manages access.
+
+25
+00:02:05,000 --> 00:02:10,000
+Timing and amounts can still
+give an outside observer clues.
+
+26
+00:02:10,000 --> 00:02:15,000
+Try Replay this order, then
+remove the receipt proof yourself.

@@ -1,0 +1,1 @@
+{"name":"local-browser-validation","private":true,"type":"module","dependencies":{"axe-core":"4.14.1","playwright-core":"1.62.1"}}

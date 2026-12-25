@@ -1,0 +1,1 @@
+{"name":"pitch-recorder","type":"module","version":"1.0.0","private":true,"scripts":{"render":"node render.mjs","qc":"node qc.mjs"},"dependencies":{"playwright-core":"1.62.1"},"optionalDependencies":{"@ffmpeg-installer/darwin-arm64":"4.1.5","@ffprobe-installer/darwin-arm64":"5.0.1"}}
