@@ -47,7 +47,9 @@ q('#done').onclick=()=>report.close()
 q('#evidence').innerHTML=`
 <h3>Recorded · Hinkal public endpoint</h3>
 <p>${measured.at.slice(0,19)} UTC. The Google signature and image digest matched. The hardware claim was <code>${measured.hardwareReported}</code>. The reference expected <code>${measured.hardwareExpected}</code>. The check stayed on hold.</p>
-<h3>BNB mainnet · Evidence pending</h3>
+<h3>BNB mainnet · Recorded public metadata</h3>
+<p>The signed token catalog lists USDC. Two RPC providers reported matching contract code hashes, symbols and decimals at block 141,571,194. Only the API catalogs carry the Hinkal signature.</p>
+<h3>Payment evidence pending</h3>
 <p>No Live key or approved payment. No quote, payout or actual customer data appears in this demonstration.</p>
 <h3>Local simulation · Merchant checks</h3>
 <p>Match the quote, chain, token, payout and one final transfer to the store. Count several inputs settled together once. Track excess refunds separately.</p>
@@ -55,19 +57,21 @@ q('#evidence').innerHTML=`
 <p>Recompute with <code>npm run verify:case</code>.</p>`
 paint()
 
-import {signedList,exercise} from './check-chain.ts'
+import {orderControl} from './check-chain.ts'
 const inspect=document.querySelector<HTMLButtonElement>('[data-verify-now]')!
 const result=q('[data-verify-result]')
 inspect.onclick=async()=>{
  inspect.disabled=true
  result.textContent=''
  result.removeAttribute('data-error')
+ result.dataset.state='checking'
  try{
-  const list=await signedList()
-  const run=exercise()
-  result.textContent='Signed list includes BNB ('+list.chain+') · Test credit twice → '+run.passes+' pass. Missing proof → '+run.blocked+'.'
+  const {meta,passes}=await orderControl()
+  result.textContent='BNB '+meta.symbol+' · '+meta.decimals+' decimals match both nodes · '+passes+' sample pass · Second order blocked.'
+  result.dataset.state='measured'
  }catch{
   result.setAttribute('data-error','')
+  result.dataset.state='inconclusive'
   result.textContent='Check incomplete. Payment remains on hold.'
  }finally{inspect.disabled=false}
 }

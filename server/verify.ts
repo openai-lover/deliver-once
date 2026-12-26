@@ -9,3 +9,8 @@ for(const [name,o,p] of [['synthetic',order,split],['wrong order',{...order,ref:
  console.log(name,r.result,r.reason)
 }
 console.log({observations,mainnet:'inconclusive'})
+import {orderControl} from '../src/check-chain.ts'
+const {passes,reusedBlocked,meta}=await orderControl()
+assert.equal(passes,1)
+assert.ok(reusedBlocked)
+console.log({recordedPublicMetadata:meta,syntheticOrders:2,passes,reusedBlocked,livePayment:'on hold'})

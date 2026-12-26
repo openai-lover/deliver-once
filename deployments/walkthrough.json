@@ -1,25 +1,25 @@
 {
-  "previousRevision": "ef65ac411bfc0ad61b812bdaa602a3bfc20c6162",
+  "previousRevision": "757508d01fcb4b1d6828884f48f584fc7781763a",
   "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
-  "tests": 17,
+  "tests": 19,
   "version": "2026-12-26",
   "sourceFiles": {
-    "deployments/web.tar.gz": "b82a47ebee2d21c90f3d3fed7ae17a393cf9ffd06ff1d7e16ad30644f67b0580",
-    "media/pitch.mp4": "1ea9cfcfe4f5fe7e0ea333d2da76c50340d28e8aff272efcd606c247632b6c24",
-    "media/captions.en.srt": "3cd995c2c7a27109fdf64f33a6a31f0f4f99db50c740365a0d39964879314ffc",
-    "media/thumbnail.png": "15b0f9dbf6549f39942d72d46bc05e7334eb7171db1bdd66aeabcb7ae200d2be"
+    "deployments/web.tar.gz": "07c04681234d4a2f03aefc74049653a0ac727a4ce26a4dc8fbbacbbdf9e1067d",
+    "media/pitch.mp4": "ad060bdd48020e27d2d82c61609d4ef52ee55de9aab98c5e7b9babc8553ee464",
+    "media/captions.en.srt": "64b6a7d6a66e08d152f899619ce7e2f16a55827ffdf4f60b7e5de9069ffd1d8c",
+    "media/thumbnail.png": "f16bd749b946a77876ccaac5692a668e9cb77f1871545e4b6bb52c5d4b318f6c"
   },
   "assets": {
+    "assets/index-BMW6REaJ.js": "618ce47fb50850cf87e6995862a2be224304de3860667e07bd6a756ce49edb9f",
     "assets/index-BXj8Jd09.css": "12d081c00530142293fd59974a943488e5f0ef768f74310a12c5dec3273f62aa",
-    "assets/index-DKVYk24e.js": "cbd8e542c1c8d36f36907638c99e27f575fdebf077abda98e73786980179302f",
-    "index.html": "393f167b8fdb5e742808f20f52c916d5b71ccdb06d2bef108a1e1bd80c7f9822"
+    "index.html": "3a307c7969cb5378d221016335783ec7cd8eb8602d5af77cf550b1042d48fe26"
   },
   "duration": 135,
   "verification": {
-    "start": 44.7,
-    "end": 60,
-    "measuredClickMs": 85,
-    "text": "Signed list includes BNB (56) · Test credit twice → 1 pass. Missing proof → 0.",
+    "start": 44.75,
+    "end": 65,
+    "measuredClickMs": 32,
+    "text": "BNB USDC · 18 decimals match both nodes · 1 sample pass · Second order blocked.",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   }

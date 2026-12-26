@@ -1,8 +1,12 @@
 # Deliver Once
 
+## Current browser check
+
+Check signed list verifies captured Hinkal chain and token data against two public BNB observations. USDC metadata matched. A synthetic credit can unlock one order only. A second order stays closed. The hardware claim differs from the reference, so live payments remain disabled. No mainnet payment was made.
+
 ## Judge walkthrough · 26 December 2026
 
-Check signed list verifies the saved Hinkal chain response, then decodes a synthetic credit. Repeating the same credit issues one pass. Missing proof issues none. The hardware claim still differs from the reference. Live payment stays disabled. No mainnet settlement occurred.
+**Check signed lists** verifies the saved Hinkal chain and token responses, compares BNB metadata from two providers and decodes a synthetic credit. Repeating the same credit issues one pass. Missing proof issues none. The hardware claim still differs from the reference. Live payment stays disabled. No mainnet settlement occurred.
 
 [Open the interactive check](https://deliver-once-kyuminkim.vercel.app/) · [Watch the new pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
@@ -83,12 +87,20 @@ Before handling real money, implement an authenticated merchant deployment and s
 
 The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
 
-## Check the signed list, then a simulated payout
+## Check the signed lists, then a simulated payout
 
-Click **Check signed list**. The first check verifies the original P-256 signature over the [public Hinkal chain catalog](evidence/public/signed-chains.json), the captured nonce and the chain 56 listing. One extra byte invalidates the signature. The key fingerprint is pinned to this capture. The browser does not establish current freshness or rerun the hardware attestation.
+Click **Check signed lists**. The first check verifies the original P-256 signature over the [public Hinkal chain catalog](evidence/public/signed-chains.json), the captured nonce and the chain 56 listing. One extra byte invalidates the signature. The key fingerprint is pinned to this capture. The browser does not establish current freshness or rerun the hardware attestation.
 
 The second check uses an **invented** binary ERC-20 Transfer event. The browser and the operator adapter share the [same event decoder](src/credit.ts). Two synthetic deposits support one payout. Replaying the same credit yields one simulated pass. Removing the receipt or subtracting one unit yields zero. A separate SQLite test consumes the same packets. The catalog signature authenticates only the catalog. It cannot authenticate a transfer, a merchant or a quote.
 
 On 26 December 2026 the public reader checked release provenance, the Google signature and binding of the instance key to the reported image before saving the chain-list response. The hardware field again read GCP_AMD_SEV, outside the GCP_AMD_SEV_SNP policy. The reader returned exit code 1, and the payment gate stayed closed. No partner key, quote, payout or user data was used. The snapshot includes an ephemeral **public verification key**, a public challenge and a chain list. No attestation JWT is retained.
 
 Run `node --test tests/signed.test.ts` offline. For independent current checks, run `node server/public-route.mjs`. The optional `--record-public-signature` replaces the snapshot only after the signed public responses verify. The pinned fingerprint in the browser must be independently reviewed for any different public key. The hardware hold remains mandatory.
+
+### A signed token list and a reused credit
+
+**Check signed lists** verifies the saved [chain](https://api.hinkal.io/supported-chains) and [token](https://api.hinkal.io/supported-tokens) responses with the same pinned P-256 public key. Both nonces must match their recordings and a one-byte change must fail. Two BNB Chain RPC providers reported identical USDC metadata, contract code hashes and block hash at [block 141,571,194](https://bscscan.com/block/141571194). The signed BNB token entry matches [the contract](https://bscscan.com/address/0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d), including 18 decimals. The RPC observations are separate from the signed bodies.
+
+The browser uses that contract address to decode a **fabricated** transfer, then reattributes the same credit to a different order with a matching reference throughout its packet. Either packet passes reconciliation on its own. The shared attribution rule gives the first order one test pass and blocks the second. The SQLite test confirms the same result after an attempted duplicate. No merchant address, deposit or order was queried on chain.
+
+Run `npm run verify:case` offline or `node server/capture-tokens.ts` for a fresh read-only comparison against the pinned key. A key rotation requires independent validation before updating the pin. Catalog membership does not establish a partner route, authorization, a live quote or settlement. The hardware policy remains on hold.

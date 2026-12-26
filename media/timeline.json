@@ -67,7 +67,9 @@
   "checks": [
     2,
     42,
+    48,
     52,
+    62,
     64,
     134
   ],
@@ -118,24 +120,24 @@
       "We open an overpayment review and keep just one access pass."
     ],
     [
-      45.2,
-      49.8,
-      "The browser checks a signed Hinkal chain list."
+      45.12,
+      49.85,
+      "We verified two signed lists from Hinkal."
     ],
     [
-      50.2,
-      54.6,
-      "The hardware report still differs from our reference."
+      50.12,
+      54.85,
+      "Two nodes confirmed the listed token on BNB Chain."
     ],
     [
-      55,
-      59.6,
-      "This credit is simulated. No mainnet payment was made."
+      55.12,
+      59.85,
+      "Trying the same test credit on another order fails."
     ],
     [
-      60,
-      65,
-      "We had no live partner key and made no mainnet payment."
+      60.12,
+      64.85,
+      "A hardware check still blocks payments. No funds moved."
     ],
     [
       65,
@@ -205,8 +207,8 @@
   ],
   "website": "deliver-once-kyuminkim.vercel.app",
   "verification": [
-    44.7,
-    60,
-    "Signed list includes BNB"
+    44.75,
+    65,
+    "18 decimals match both nodes"
   ]
 }

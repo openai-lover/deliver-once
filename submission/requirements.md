@@ -1,5 +1,9 @@
 # Account check · SUBMITTED
 
+## Current browser check
+
+Check signed list verifies captured Hinkal chain and token data against two public BNB observations. USDC metadata matched. A synthetic credit can unlock one order only. A second order stays closed. The hardware claim differs from the reference, so live payments remain disabled. No mainnet payment was made.
+
 2026-12-25 UTC · [Website](https://deliver-once-kyuminkim.vercel.app/) · [Pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136671926080991535) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 [Deliver Once](https://www.hackquest.io/ko/projects/Deliver-Once) received a submission success message for Hinkal in BNB Privacy Hackathon on 25 December 2026 at 13:15 UTC. The refreshed dashboard listed this submission. We reopened the entry and verified both track selections and all four URLs. Judging eligibility is unconfirmed.

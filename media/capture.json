@@ -7,10 +7,10 @@
   "duration": 135,
   "sourceFrames": 273,
   "verification": {
-    "start": 44.7,
-    "end": 60,
-    "measuredClickMs": 85,
-    "text": "Signed list includes BNB (56) · Test credit twice → 1 pass. Missing proof → 0.",
+    "start": 44.75,
+    "end": 65,
+    "measuredClickMs": 32,
+    "text": "BNB USDC · 18 decimals match both nodes · 1 sample pass · Second order blocked.",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   },

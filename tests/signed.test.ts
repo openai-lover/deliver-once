@@ -34,3 +34,32 @@ test('removed or unrelated token events and malformed encodings cannot establish
  assert.throws(()=>credits([{...transfer,data:'0x'}],terms.asset))
  assert.throws(()=>credits([{...transfer,logIndex:-1}],terms.asset))
 })
+
+import {orderControl,signedAsset} from '../src/check-chain.ts'
+import tokens from '../evidence/public/signed-tokens.json' with {type:'json'}
+test('signed USDC entry agrees with both archived BNB contract reads',async()=>{
+ const r=await signedAsset()
+ assert.deepEqual([r.block,r.symbol,r.chain,r.decimals],[141571194,'USDC',56,18])
+ for(const edit of [{nonce:'changed'},{signature:sample.signature},{body:tokens.body+' '},{source:sample.source}])
+  await assert.rejects(signedAsset({...tokens,...edit}))
+ for(const edit of [{address:'0x1'},{source:tokens.reads[0].source},{hash:'0x1'},{codeHash:'0x1'},{decimals:6},{chain:97}]){
+  const copy=structuredClone(tokens)
+  Object.assign(copy.reads[1],edit)
+  await assert.rejects(signedAsset(copy))
+ }
+})
+test('the same credit rebadged as a second order fails in both the browser and SQLite',async()=>{
+ const {run,second,duplicate,passes,reusedBlocked}=await orderControl()
+ assert.equal(passes,1)
+ assert.equal(reusedBlocked,true)
+ const ledger=new Ledger(':memory:')
+ try{
+  const pub=()=>generateKeyPairSync('ed25519').publicKey.export({type:'spki',format:'pem'}).toString()
+  const a=ledger.create(run.terms,pub()),b=ledger.create(second,pub())
+  ledger.ingest(a,run.packet,171)
+  ledger.ingest(a,run.packet,172)
+  assert.throws(()=>ledger.ingest(b,duplicate,173),/Credit already attributed/)
+  assert.deepEqual(ledger.counts(a),[1,1,0])
+  assert.deepEqual(ledger.counts(b),[0,0,0])
+ }finally{ledger.db.close()}
+})

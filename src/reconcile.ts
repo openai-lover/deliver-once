@@ -44,3 +44,11 @@ export function count(o:Order,packets:Packet[]){
  }
  return [deposits.size,payouts.size,Math.min(payouts.size,1),Math.max(0,payouts.size-1)]
 }
+
+// Used both by the browser exercise and by the SQLite receipt transaction.
+export function attribution(owner:unknown,id:string){
+ if(!id)throw Error('Missing order identity')
+ if(owner===undefined)return 'new'
+ if(owner===id)return 'repeat'
+ throw Error('Credit already attributed')
+}

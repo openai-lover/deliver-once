@@ -1,6 +1,6 @@
 import {DatabaseSync} from 'node:sqlite'
 import {createPublicKey,randomUUID,verify} from 'node:crypto'
-import {reconcile,type Order,type Packet} from '../src/reconcile.ts'
+import {reconcile,attribution,type Order,type Packet} from '../src/reconcile.ts'
 type Intent='collect'|'open'|'status'
 const domain='Deliver Once / report access / v1'
 export class Ledger {
@@ -35,7 +35,7 @@ export class Ledger {
   this.db.prepare('INSERT INTO audit(orderId,status,stamp,reason) VALUES (?,?,?,?)').run(id,d.result,now,d.reason)
   if(!d.id)return d
   const prev=this.db.prepare('SELECT orderId FROM receipts WHERE id=?').get(d.id)
-  if(prev){if(prev.orderId!==id)throw Error('Credit already attributed');return d}
+  if(attribution(prev?.orderId,id)==='repeat')return d
   this.db.prepare('INSERT INTO receipts VALUES (?,?)').run(d.id,id)
   for(const h of packet.payout.payers)this.db.prepare('INSERT INTO inputs VALUES (?,?)').run(order.env+'/56/'+h,d.id)
   const first=this.db.prepare('INSERT OR IGNORE INTO rights VALUES (?,?)').run(id,randomUUID())

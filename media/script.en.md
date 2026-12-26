@@ -18,13 +18,13 @@
 
 00:00:38  We open an overpayment review and keep just one access pass.
 
-00:00:45  The browser checks a signed Hinkal chain list.
+00:00:45  We verified two signed lists from Hinkal.
 
-00:00:50  The hardware report still differs from our reference.
+00:00:50  Two nodes confirmed the listed token on BNB Chain.
 
-00:00:55  This credit is simulated. No mainnet payment was made.
+00:00:55  Trying the same test credit on another order fails.
 
-00:01:00  We had no live partner key and made no mainnet payment.
+00:01:00  A hardware check still blocks payments. No funds moved.
 
 00:01:05  In the simulation, remove the receipt that proves the credit.
 
