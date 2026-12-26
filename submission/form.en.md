@@ -12,7 +12,7 @@ Codebase URL — https://github.com/openai-lover/deliver-once
 
 App website URL — https://deliver-once-kyuminkim.vercel.app/
 
-URL of your X post introducing the product — https://x.com/bakincoin/status/2136420854833787235
+URL of your X post introducing the product — https://x.com/AlphaGgang/status/2136671926080991535
 
 Video pitch URL — https://deliver-once-kyuminkim.vercel.app/pitch.mp4
 
