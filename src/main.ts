@@ -54,3 +54,20 @@ q('#evidence').innerHTML=`
 <p>A signed device challenge protects first access and reopening. The provider and store can still see order information.</p>
 <p>Recompute with <code>npm run verify:case</code>.</p>`
 paint()
+
+import {signedList,exercise} from './check-chain.ts'
+const inspect=document.querySelector<HTMLButtonElement>('[data-verify-now]')!
+const result=q('[data-verify-result]')
+inspect.onclick=async()=>{
+ inspect.disabled=true
+ result.textContent=''
+ result.removeAttribute('data-error')
+ try{
+  const list=await signedList()
+  const run=exercise()
+  result.textContent='Signed list includes BNB ('+list.chain+') · Test credit twice → '+run.passes+' pass. Missing proof → '+run.blocked+'.'
+ }catch{
+  result.setAttribute('data-error','')
+  result.textContent='Check incomplete. Payment remains on hold.'
+ }finally{inspect.disabled=false}
+}

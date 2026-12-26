@@ -2,9 +2,7 @@
 
 [Watch on the public site](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Transcript](script.en.md) · [Subtitles](captions.en.srt) · [Technical review](qc.json)
 
-The English narration is synthetic speech generated with OpenAI Sound. The final encode contains the audio. The isolated voice track is excluded. To reuse it for a compatible cut, extract it from a retained copy of this video using FFmpeg. A new take without an audio argument is silent. There is no soundtrack. The English captions are also burned into the video.
-
-The footage is taken from a Chrome session against the deployed demonstration. A scripted clock drives the browser replay, with captures twice per second and at scheduled actions. Pictures are held between captures on a 30 fps timeline. The timeline cannot measure live protocol latency. The evidence panel and presentation label separate experiments. Review stills are in review/. The final public file digest, playback ranges and dropped frame count at 8× are recorded in [the release check](../deployments/release.json). Full local decoding is separate from the accelerated playback check.
+The English narration is synthetic speech from OpenAI Sound. This cut shows the production build in Chrome. A separate real-clock interaction checks the verification button. Its visible result and elapsed time are in [capture.json](capture.json). The main walkthrough uses a presentation clock. Video dwell times do not measure the network. The English captions are burned into the video. The final MP4 contains the narration. No separate voice source or credential is bundled.
 
 ## Reproduction
 

@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-26T05:15:38.429Z",
+  "source": "https://api.hinkal.io/supported-chains",
+  "nonce": "22f609c7-a031-4c33-b5fa-4b9894dc8b0f",
+  "body": "{\"success\":true,\"chains\":[{\"chainId\":1,\"name\":\"Ethereum\"},{\"chainId\":8453,\"name\":\"Base\"},{\"chainId\":137,\"name\":\"Polygon\"},{\"chainId\":42161,\"name\":\"Arbitrum\"},{\"chainId\":56,\"name\":\"BNB Chain\"},{\"chainId\":5042,\"name\":\"Arc\"},{\"chainId\":5042002,\"name\":\"Arc Testnet\"},{\"chainId\":4217,\"name\":\"Tempo\"},{\"chainId\":4663,\"name\":\"Robinhood\"},{\"chainId\":501,\"name\":\"Solana\"},{\"chainId\":728126428,\"name\":\"Tron\"},{\"chainId\":3448148188,\"name\":\"Tron Nile\"}],\"nonce\":\"22f609c7-a031-4c33-b5fa-4b9894dc8b0f\",\"responseBinding\":{\"status\":200,\"requestHash\":\"e69f37ce95e14b042c3f1b77ee3211a832e954d77a94bc409e4436aba29da461\"}}",
+  "signature": "ANReDsec8dKPerVmRpW2ZSSffjny8om/AnJ4yt6rLv6FwlCIkLg35aF6Nkti6bD2BChZVJCm/buc2v9w7w2b1Q==",
+  "publicSpki": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4amEukoJimkgyixpNurMG0nov4NGXBLmvayHK3l5WgJ4uA077c648p+G45/Y3XWr4K79LnhxGn+yJE8Pm73OEA==",
+  "imageDigest": "sha256:e703a513ef84260ac5fb95cab8d2f4fda1375aad1f1d334324e5f71c01fe8c21",
+  "reportedHardware": "GCP_AMD_SEV",
+  "hardwarePolicy": "GCP_AMD_SEV_SNP"
+}

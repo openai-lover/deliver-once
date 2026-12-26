@@ -6,7 +6,7 @@
     720
   ],
   "replayHz": 2,
-  "thumb": 33,
+  "thumb": 52,
   "actions": [
     [
       0.35,
@@ -65,15 +65,10 @@
     ]
   ],
   "checks": [
-    3,
-    11,
-    21,
-    35,
-    53,
-    70,
-    86,
-    96,
-    107,
+    2,
+    42,
+    52,
+    64,
     134
   ],
   "captions": [
@@ -123,19 +118,19 @@
       "We open an overpayment review and keep just one access pass."
     ],
     [
-      45,
-      50,
-      "Here is a separate check against the public Hinkal endpoint."
+      45.2,
+      49.8,
+      "The browser checks a signed Hinkal chain list."
     ],
     [
-      50,
-      55,
-      "We verified the Google signature and compared the image digest."
+      50.2,
+      54.6,
+      "The hardware report still differs from our reference."
     ],
     [
       55,
-      60,
-      "The hardware claim differed from the reference, so we stopped."
+      59.6,
+      "This credit is simulated. No mainnet payment was made."
     ],
     [
       60,
@@ -208,5 +203,10 @@
       "Try Replay this order, then remove the receipt proof yourself."
     ]
   ],
-  "website": "deliver-once-kyuminkim.vercel.app"
+  "website": "deliver-once-kyuminkim.vercel.app",
+  "verification": [
+    44.7,
+    60,
+    "Signed list includes BNB"
+  ]
 }

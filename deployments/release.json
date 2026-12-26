@@ -100,5 +100,6 @@
       "ended": true,
       "method": "Signed-out Chrome. Muted 8× playback to ended. Remote SHA-256 checked against the locally reviewed encode when available."
     }
-  }
+  },
+  "edition": "Previous release. See walkthrough.json for the revised build."
 }

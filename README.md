@@ -1,5 +1,11 @@
 # Deliver Once
 
+## Judge walkthrough · 26 December 2026
+
+Check signed list verifies the saved Hinkal chain response, then decodes a synthetic credit. Repeating the same credit issues one pass. Missing proof issues none. The hardware claim still differs from the reference. Live payment stays disabled. No mainnet settlement occurred.
+
+[Open the interactive check](https://deliver-once-kyuminkim.vercel.app/) · [Watch the new pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
+
 [Interactive demo](https://deliver-once-kyuminkim.vercel.app/) · [English pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/deliver-once/blob/c52fa49299b1c9a40f5e1ed299898b7ad262fe0c/server/hinkal.ts) · [Release checks](deployments/release.json)
 
 **Two deposits can settle once.** A digital report shop needs to distinguish combined deposits, duplicate status checks and separate overpayments while limiting the public link between a reader and a merchant.
@@ -76,3 +82,13 @@ Before handling real money, implement an authenticated merchant deployment and s
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
 
 The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
+
+## Check the signed list, then a simulated payout
+
+Click **Check signed list**. The first check verifies the original P-256 signature over the [public Hinkal chain catalog](evidence/public/signed-chains.json), the captured nonce and the chain 56 listing. One extra byte invalidates the signature. The key fingerprint is pinned to this capture. The browser does not establish current freshness or rerun the hardware attestation.
+
+The second check uses an **invented** binary ERC-20 Transfer event. The browser and the operator adapter share the [same event decoder](src/credit.ts). Two synthetic deposits support one payout. Replaying the same credit yields one simulated pass. Removing the receipt or subtracting one unit yields zero. A separate SQLite test consumes the same packets. The catalog signature authenticates only the catalog. It cannot authenticate a transfer, a merchant or a quote.
+
+On 26 December 2026 the public reader checked release provenance, the Google signature and binding of the instance key to the reported image before saving the chain-list response. The hardware field again read GCP_AMD_SEV, outside the GCP_AMD_SEV_SNP policy. The reader returned exit code 1, and the payment gate stayed closed. No partner key, quote, payout or user data was used. The snapshot includes an ephemeral **public verification key**, a public challenge and a chain list. No attestation JWT is retained.
+
+Run `node --test tests/signed.test.ts` offline. For independent current checks, run `node server/public-route.mjs`. The optional `--record-public-signature` replaces the snapshot only after the signed public responses verify. The pinned fingerprint in the browser must be independently reviewed for any different public key. The hardware hold remains mandatory.

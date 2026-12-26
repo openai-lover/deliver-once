@@ -1,0 +1,26 @@
+{
+  "previousRevision": "ef65ac411bfc0ad61b812bdaa602a3bfc20c6162",
+  "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "tests": 17,
+  "version": "2026-12-26",
+  "sourceFiles": {
+    "deployments/web.tar.gz": "b82a47ebee2d21c90f3d3fed7ae17a393cf9ffd06ff1d7e16ad30644f67b0580",
+    "media/pitch.mp4": "1ea9cfcfe4f5fe7e0ea333d2da76c50340d28e8aff272efcd606c247632b6c24",
+    "media/captions.en.srt": "3cd995c2c7a27109fdf64f33a6a31f0f4f99db50c740365a0d39964879314ffc",
+    "media/thumbnail.png": "15b0f9dbf6549f39942d72d46bc05e7334eb7171db1bdd66aeabcb7ae200d2be"
+  },
+  "assets": {
+    "assets/index-BXj8Jd09.css": "12d081c00530142293fd59974a943488e5f0ef768f74310a12c5dec3273f62aa",
+    "assets/index-DKVYk24e.js": "cbd8e542c1c8d36f36907638c99e27f575fdebf077abda98e73786980179302f",
+    "index.html": "393f167b8fdb5e742808f20f52c916d5b71ccdb06d2bef108a1e1bd80c7f9822"
+  },
+  "duration": 135,
+  "verification": {
+    "start": 44.7,
+    "end": 60,
+    "measuredClickMs": 85,
+    "text": "Signed list includes BNB (56) · Test credit twice → 1 pass. Missing proof → 0.",
+    "second": "",
+    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  }
+}

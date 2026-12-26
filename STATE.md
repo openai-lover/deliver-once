@@ -1,5 +1,13 @@
 # SUBMITTED · Deliver Once
 
+## Judge walkthrough · 26 December 2026
+
+Check signed list verifies the saved Hinkal chain response, then decodes a synthetic credit. Repeating the same credit issues one pass. Missing proof issues none. The hardware claim still differs from the reference. Live payment stays disabled. No mainnet settlement occurred.
+
+[Open the interactive check](https://deliver-once-kyuminkim.vercel.app/) · [Watch the new pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
+
+## Previous submission record
+
 2026-12-25 UTC · Hinkal · KYUMIN KIM
 
 [Website](https://deliver-once-kyuminkim.vercel.app/) · [Pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136671926080991535) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)

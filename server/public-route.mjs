@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import {createRequire} from 'node:module'
 import {execFileSync} from 'node:child_process'
 import {createHash,X509Certificate,randomUUID,createPublicKey,verify} from 'node:crypto'
-import {mkdtempSync,rmSync} from 'node:fs'
+import {mkdtempSync,rmSync,writeFileSync} from 'node:fs'
 import {join} from 'node:path'
 import {tmpdir} from 'node:os'
 import {origin,checkSignature} from './attest.ts'
@@ -66,7 +66,7 @@ async function signed(path,key){
  const signature=response.headers.get('x-hinkal-response-signature')
  checkSignature(body,signature,key||payload.verificationPublicKey)
  assert.throws(()=>checkSignature(body+' ',signature,key||payload.verificationPublicKey))
- return {nonce,payload}
+ return {nonce,payload,body,signature}
 }
 const report={observedAt:new Date().toISOString(),service:origin,payment:'not attempted',policy:'GCP_AMD_SEV_SNP',
  scope:'Public catalog and release checks only. A supported asset in the general catalog does not establish partner routing, fees or settlement.'}
@@ -93,7 +93,8 @@ try{
  assert.equal(report.provenance.digest,a.imageDigest)
  report.attestation={googleSignature:true,digestMatchesRelease:true,nonce:true,issuer:true,boot:true,debugDisabled:true,time:true,attestedP256:true,
   reportedHardware:jwt.hwmodel,hardwareMatchesPolicy:jwt.hwmodel===report.policy}
- const {payload:c}=await signed('supported-chains',key)
+ const chains=await signed('supported-chains',key)
+ const c=chains.payload
  const {payload:t}=await signed('supported-tokens',key)
  assert(c.success&&t.success)
  const bnb=c.chains.filter(k=>k.chainId===56)
@@ -111,6 +112,14 @@ try{
  report.nonceEchoMatched=true
  report.modifiedBodiesRejected=true
  report.result=report.attestation.hardwareMatchesPolicy?'public checks passed':'hold due to hardware mismatch'
+ // Retain only public chain metadata. Never export the attestation token or a credential.
+ if(process.argv.includes('--record-public-signature')){
+  assert(!/authorization|jwt|password|secret|bearer|private.key|hk_sk/i.test(chains.body))
+  const sample={at:report.observedAt,source:origin+'/supported-chains',nonce:chains.nonce,
+   body:chains.body,signature:chains.signature,publicSpki:createPublicKey(key).export({type:'spki',format:'der'}).toString('base64'),
+   imageDigest:a.imageDigest,reportedHardware:jwt.hwmodel,hardwarePolicy:report.policy}
+  writeFileSync('evidence/public/signed-chains.json',JSON.stringify(sample,null,2)+'\n')
+ }
  if(!report.attestation.hardwareMatchesPolicy)process.exitCode=1
 }catch(e){
  report.result='inconclusive'

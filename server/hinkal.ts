@@ -1,8 +1,9 @@
 // Never import into the public reader. No live address creation, fund movement or recovery.
 import {attest,checkSignature,origin} from './attest.ts'
 import {randomUUID} from 'node:crypto'
-import {createPublicClient,http,decodeEventLog,erc20Abi,isAddress,isHash,type Address,type Hex} from 'viem'
+import {createPublicClient,http,erc20Abi,isAddress,isHash,type Address,type Hex} from 'viem'
 import {bsc} from 'viem/chains'
+import {credits} from '../src/credit.ts'
 import type {Receipt,Packet,Order} from '../src/reconcile.ts'
 import type {Ledger} from './ledger.ts'
 type Terms={token:Address,shop:Address,refund:Address,amount:string,decimals:number}
@@ -69,12 +70,7 @@ async function credit(hash:Hex,token:Address){
  const finalized=await c.getBlock({blockTag:'finalized'})
  const block=await c.getBlock({blockNumber:r.blockNumber})
  const receipt:Receipt={chain:56,hash:r.transactionHash,success:r.status==='success',finalized:r.blockNumber<=finalized.number&&r.blockHash===block.hash,logs:[]}
- for(const log of r.logs){
-  if(!equal(log.address,token)||log.removed)continue
-  if(log.topics[0]!=='0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef')continue
-  const {args}=decodeEventLog({abi:erc20Abi,eventName:'Transfer',topics:log.topics,data:log.data})
-  receipt.logs.push({index:log.logIndex,asset:token.toLowerCase(),to:args.to.toLowerCase(),value:args.value.toString()})
- }
+ receipt.logs=credits(r.logs,token)
  return receipt
 }
 // Recheck an existing authorized order. The signed quote must come from the operator's private store.

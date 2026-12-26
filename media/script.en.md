@@ -18,11 +18,11 @@
 
 00:00:38  We open an overpayment review and keep just one access pass.
 
-00:00:45  Here is a separate check against the public Hinkal endpoint.
+00:00:45  The browser checks a signed Hinkal chain list.
 
-00:00:50  We verified the Google signature and compared the image digest.
+00:00:50  The hardware report still differs from our reference.
 
-00:00:55  The hardware claim differed from the reference, so we stopped.
+00:00:55  This credit is simulated. No mainnet payment was made.
 
 00:01:00  We had no live partner key and made no mainnet payment.
 

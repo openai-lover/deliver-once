@@ -44,19 +44,19 @@ We open an overpayment review
 and keep just one access pass.
 
 10
-00:00:45,000 --> 00:00:50,000
-Here is a separate check against
-the public Hinkal endpoint.
+00:00:45,200 --> 00:00:49,800
+The browser checks a
+signed Hinkal chain list.
 
 11
-00:00:50,000 --> 00:00:55,000
-We verified the Google signature
-and compared the image digest.
+00:00:50,200 --> 00:00:54,600
+The hardware report still
+differs from our reference.
 
 12
-00:00:55,000 --> 00:01:00,000
-The hardware claim differed from
-the reference, so we stopped.
+00:00:55,000 --> 00:00:59,600
+This credit is simulated.
+No mainnet payment was made.
 
 13
 00:01:00,000 --> 00:01:05,000

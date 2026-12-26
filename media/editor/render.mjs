@@ -71,10 +71,38 @@ try {
   if(virtual) await page.clock.runFor(120)
   await delay(plan.settleMs||350)
   if(plan.ready) await page.locator(plan.ready).waitFor({state:'visible'})
-  const snapshot=async t=>frame(t,await page.screenshot({type:'jpeg',quality:96,animations:virtual?'disabled':'allow',timeout:5000}))
+  const [trialStart,trialEnd,phrase]=plan.verification
+  const trial=await browser.newPage({viewport:{width,height},deviceScaleFactor:Math.min(1920/width,960/height),locale:'en-US',timezoneId:'UTC'})
+  trial.on('pageerror',e=>errors.push(e.name))
+  await trial.goto(url,{waitUntil:'load',timeout:30000})
+  await trial.evaluate(()=>document.fonts.ready)
+  const button=trial.locator('button[data-verify-now]')
+  await button.hover()
+  const before=await trial.screenshot({type:'jpeg',quality:96})
+  const tick=performance.now()
+  await button.click()
+  const box=trial.locator('[data-verify-result]').filter({hasText:phrase})
+  await box.waitFor({state:'visible',timeout:16000}).catch(async e=>{console.log('Test result',await trial.locator('[data-verify-result]').allTextContents());throw e})
+  const elapsed=Math.round(performance.now()-tick)
+  const content=await box.innerText()
+  if(/incomplete|inconclusive|could not|saved portal result/i.test(content)) throw Error(content)
+  await trial.evaluate(()=>document.fonts.ready)
+  await delay(240)
+  const after=await trial.screenshot({type:'jpeg',quality:96})
+  let negative,second=''
+  if(phrase==='Exact amount matched'){
+    await trial.locator('[data-fault]').click()
+    await button.click()
+    const rejected=trial.locator('[data-verify-result]').filter({hasText:'One zatoshi short'})
+    await rejected.waitFor({state:'visible',timeout:6000})
+    second=await rejected.innerText()
+    negative=await trial.screenshot({type:'jpeg',quality:96})
+  }
+  console.log('Verified',content.slice(0,330),elapsed)
+  const snapshot=async t=>frame(t,t>=trialStart&&t<trialEnd?(t<trialStart+1?before:negative&&t>=102?negative:after):await page.screenshot({type:'jpeg',quality:96,animations:virtual?'disabled':'allow',timeout:5000}))
   async function act([at,op,target,value]) {
     const element=target?page.locator(target).first():null
-    if(op==='click') await element.click()
+    if(op==='click') await element.click({timeout:5500})
     else if(op==='hover') await element.hover()
     else if(op==='fill') await element.fill(value)
     else if(op==='press') await page.keyboard.press(target)
@@ -113,7 +141,7 @@ try {
   }
   await browser.close();browser=null
   const entries=[...frames.entries()].sort((a,b)=>a[0]-b[0])
-  const meta={version,viewport:[width,height],duration,sourceFrames:entries.length,mode:virtual?'Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.':'Live browser screencast',replayHz:virtual,actions:performed,scriptErrors:errors}
+  const meta={version,viewport:[width,height],duration,sourceFrames:entries.length,verification:{start:trialStart,end:trialEnd,measuredClickMs:elapsed,text:content,second,scope:"Separate real-clock check on the production build. Hold times in video are editorial."},mode:virtual?'Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.':'Live browser screencast',replayHz:virtual,actions:performed,scriptErrors:errors}
   save('capture.json',JSON.stringify(meta,null,2)+'\n')
   if(errors.length) throw Error('Uncaught browser errors '+errors)
   const lines=entries.map(([n,file],i)=>'file '+file+'\nduration '+(((entries[i+1]||[frameCount])[0]-n)/30).toFixed(7))
@@ -123,7 +151,7 @@ try {
   run(['-i',source[1],'-vf',scale.replace('1920:1080:(ow-iw)/2:(960-ih)/2','1920:1080:(ow-iw)/2:(1080-ih)/2'),'-frames:v','1',join(out,'thumbnail.png')])
   if(audio && +inspect(resolve(audio)).format.duration>duration+0.1) throw Error('Voice track too long')
   const path=join(out,'pitch.mp4')
-  run(['-f','concat','-safe','0','-i','frames.txt',...(audio?['-i',resolve(audio),'-c:a','aac','-b:a','160k','-af','apad']:['-an']),'-vf','fps=30,'+scale+',ass=captions.ass,format=yuv420p','-t',String(duration),'-c:v','libx264','-threads',String(plan.threads||4),'-crf','16','-preset','veryfast','-movflags','+faststart','-metadata','title='+title,path])
+  run(['-f','concat','-safe','0','-i','frames.txt',...(audio?['-i',resolve(audio),'-c:a','aac','-b:a','160k','-af','apad']:['-an']),'-vf','fps=30,'+scale+',ass=captions.ass,format=yuv420p','-t',String(duration),'-c:v','libx264','-threads',String(plan.threads||3),'-crf','16','-preset','veryfast','-movflags','+faststart','-metadata','title='+title,path])
   qc(out,plan)
 } finally {
   await browser?.close()

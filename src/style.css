@@ -89,3 +89,22 @@ code{font-size:14px;overflow-wrap:anywhere}
  dialog{padding:16px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.seal{display:flex;align-items:center;gap:19px;padding:10px 16px;border-left:3px solid var(--green);
+ background:#e2e7da;margin:0 0 20px}
+.seal button{background:var(--green);color:#fffef9;border-color:var(--green);white-space:nowrap}
+.seal button:hover{background:#293e33}
+.seal small{display:block;font-size:13px;color:#465845;margin-bottom:2px}
+.seal p,.seal [role=status]{font-size:16px;line-height:1.35;margin:0;color:#243e2d;font-weight:600}
+.seal [role=status]:not(:empty)+p{display:none}
+.seal [data-error]{color:#962e20}
+@media(min-width:761px) and (max-height:795px){
+ header{padding:9px 0}.intro{margin:15px 0}.seal{margin-bottom:16px}
+ .routes{padding:0}.book-row{padding-bottom:14px;margin-bottom:11px}
+ .receipt{padding:19px 28px}.outcome{min-height:71px}dl{margin:12px 0;padding:7px 0}
+ footer{padding:11px 0;margin-top:13px}
+}
+@media(max-width:760px){
+ .seal{gap:6px;flex-wrap:wrap;justify-content:center;text-align:center;padding:9px;margin:0 0 14px}
+ .seal button{min-height:38px}.seal p,.seal [role=status]{font-size:13px}.seal small{font-size:11px}
+}

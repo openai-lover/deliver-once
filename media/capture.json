@@ -6,6 +6,14 @@
   ],
   "duration": 135,
   "sourceFrames": 273,
+  "verification": {
+    "start": 44.7,
+    "end": 60,
+    "measuredClickMs": 85,
+    "text": "Signed list includes BNB (56) · Test credit twice → 1 pass. Missing proof → 0.",
+    "second": "",
+    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  },
   "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",
   "replayHz": 2,
   "actions": [
