@@ -1,16 +1,27 @@
 # SUBMITTED · Deliver Once
 
-## Judge walkthrough · 26 December 2026
+## Interactive walkthrough
+
+Open the book, repeat the notice, add a payment and try removing the receipt.
+
+Check signed lists verifies saved Hinkal chain and token responses. BNB USDC decimals matched two public node observations. A synthetic credit unlocked one order and failed on a second. A hardware attestation mismatch keeps live payments disabled. No mainnet payment or settlement occurred.
+
+[Project](https://www.hackquest.io/ko/projects/Deliver-Once) · [Website](https://deliver-once-kyuminkim.vercel.app/) · [English video](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [X introduction](https://x.com/AlphaGgang/status/2137178015000121467) · [Submission records](submission/links.json)
+
+## Earlier checks
+
+These records describe prior checks and controls. See the [current guide](submission/judge.en.md) for this edition.
+
+## Trial notes · 26 December 2026
 
 Check signed list verifies captured Hinkal chain and token data against two public BNB observations. USDC metadata matched. A synthetic credit can unlock one order only. A second order stays closed. The hardware claim differs from the reference, so live payments remain disabled. No mainnet payment was made.
 
-[Open the interactive check](https://deliver-once-kyuminkim.vercel.app/) · [Watch the new pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
 ## Previous submission record
 
 2026-12-25 UTC · Hinkal · KYUMIN KIM
 
-[Website](https://deliver-once-kyuminkim.vercel.app/) · [Pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136671926080991535) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+[Website](https://deliver-once-kyuminkim.vercel.app/) · [Pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · X introduction listed above · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 [Deliver Once](https://www.hackquest.io/ko/projects/Deliver-Once) received a submission success message for Hinkal in BNB Privacy Hackathon on 25 December 2026 at 13:15 UTC. The refreshed dashboard listed this submission. We reopened the entry and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 

@@ -1,5 +1,9 @@
-# Deliver Once | A report checkout
+# Deliver Once
 
-Check signed list verifies captured Hinkal chain and token data against two public BNB observations. USDC metadata matched. A synthetic credit can unlock one order only. A second order stays closed. The hardware claim differs from the reference, so live payments remain disabled. No mainnet payment was made.
+Did a reader split one payment or pay twice? Deliver Once shows a bookshop how to handle both cases with a single reading pass.
 
-[Interactive check](https://deliver-once-kyuminkim.vercel.app/) · [Pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Browser result](../media/capture.json) · [Release manifest](../deployments/walkthrough.json)
+Open the book, repeat the notice, add a payment and try removing the receipt.
+
+Check signed lists verifies saved Hinkal chain and token responses. BNB USDC decimals matched two public node observations. A synthetic credit unlocked one order and failed on a second. A hardware attestation mismatch keeps live payments disabled. No mainnet payment or settlement occurred.
+
+[Try the app](https://deliver-once-kyuminkim.vercel.app/) · [Watch the walkthrough](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Review the evidence](../README.md) · [Inspect the recording](../media/capture.json)
