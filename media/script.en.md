@@ -1,53 +1,63 @@
-# Deliver Once | A report checkout
+# Deliver Once
 
-00:00:00  A direct transfer links the reader and the store.
+**00:00 · Did the reader pay twice?**  
+A reader pays for one book in two parts. How many passes should the shop issue?  
+_Simulated checkout_
 
-00:00:04  This simulation shows how Hinkal separates the two wallets.
+**00:09 · A repeat notice**  
+The same payout notice arrives again. The reader keeps one pass.  
+_Simulated checkout_
 
-00:00:08  Our reader makes two deposits toward a single report order.
+**00:18 · A second payment**  
+A third deposit pays for the whole book again. This time the shop has extra money.  
+_Simulated checkout_
 
-00:00:13  They settle together. The store issues one access pass.
+**00:27 · Three deposits, two payouts**  
+The first two deposits settled together. The third produced a separate credit.  
+_Simulated checkout_
 
-00:00:17  Now the store checks the exact same payment record again.
+**00:36 · One pass, one review**  
+The shop flags the extra payment for review. It does not issue another pass.  
+_Simulated checkout_
 
-00:00:22  Watch the receipt. All four totals stay exactly the same.
+**00:45 · A notice without a receipt**  
+Remove the receipt. A message saying the order was paid cannot unlock the book.  
+_Missing receipt test_
 
-00:00:27  A third deposit funds a second full payout to the store.
+**00:54 · Restore the credit**  
+The shop matches the payout to a confirmed credit. Now the book opens.  
+_Simulated checkout_
 
-00:00:32  The merchant now has two credits against one order.
+**01:03 · Check the signed lists**  
+Hinkal’s signed lists pass. Reusing one test credit on a second order fails.  
+_Saved Hinkal data_
 
-00:00:38  We open an overpayment review and keep just one access pass.
+**01:12 · What the shop checks**  
+Hinkal supplies the payout record in this design. The shop decides when to deliver.  
+_Design review_
 
-00:00:45  We verified two signed lists from Hinkal.
+**01:21 · Why payments are off**  
+The hardware report differed from the reference. We kept live payments disabled.  
+_Saved hardware check_
 
-00:00:50  Two nodes confirmed the listed token on BNB Chain.
+**01:30 · Two independent reads**  
+Two nodes agreed on the token details. We made no mainnet payment.  
+_Saved BNB records_
 
-00:00:55  Trying the same test credit on another order fails.
+**01:39 · What remains visible**  
+Both services see the order. Timing can still give other observers clues.  
+_Privacy limits_
 
-00:01:00  A hardware check still blocks payments. No funds moved.
+**01:48 · One event arrives twice**  
+Watch all four totals as the same notice returns. None of them changes.  
+_Simulated checkout_
 
-00:01:05  In the simulation, remove the receipt that proves the credit.
+**01:57 · A second credit**  
+Now add a separate test payment. The review count rises. Access stays the same.  
+_Simulated checkout_
 
-00:01:11  The deposits are still visible, yet access stays closed.
+**02:06 · Open the book**  
+Choose Replay this order. Can you spot the moment the reader pays twice?  
+_Interactive demo_
 
-00:01:16  Restore the receipt and one matched payout grants a pass.
-
-00:01:21  The store counts confirmed credits, even when status updates repeat.
-
-00:01:26  Returning excess funds does not create a second merchant payout.
-
-00:01:32  This example does include a second full credit to the store.
-
-00:01:37  That is why the review count rises while access stays unchanged.
-
-00:01:42  A separate device key protects each order in our local ledger.
-
-00:01:48  Knowing the order number alone cannot unlock the report.
-
-00:01:54  The merchant and the provider can still observe payment details.
-
-00:01:59  Hinkal handles the payment route. The shop manages access.
-
-00:02:05  Timing and amounts can still give an outside observer clues.
-
-00:02:10  Try Replay this order, then remove the receipt proof yourself.
+[Try the app](https://deliver-once-kyuminkim.vercel.app/)

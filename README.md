@@ -1,21 +1,29 @@
 # Deliver Once
 
+Did a reader split one payment or pay twice? Deliver Once shows a bookshop how to handle both cases with a single reading pass.
+
+[Try the app](https://deliver-once-kyuminkim.vercel.app/) · [Watch the English demo](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/captions.en.srt) · [Check the files](deployments/walkthrough.json)
+
 ## Interactive edition
 
-Follow two deposits for one order and try a repeated notice. The checkout is simulated. Check signed lists tests saved asset data. No mainnet payment or settlement is claimed.
+Open the book, repeat the notice, add a payment and try removing the receipt.
 
-[Open the updated app](https://deliver-once-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+Check signed lists verifies saved Hinkal chain and token responses. BNB USDC decimals matched two public node observations. A synthetic credit unlocked one order and failed on a second. A hardware attestation mismatch keeps live payments disabled. No mainnet payment or settlement occurred.
 
+[Film and reproduction](media/README.md) · [Browser capture](media/capture.json) · [Media checks](media/qc.json) · [Submission links](submission/links.json)
 
-## Current browser check
+## Technical record
+
+The notes below preserve earlier experiments and their limitations. Some controls had different names in those builds. Use the interactive edition above for the current walkthrough.
+
+## Earlier browser test
 
 Check signed list verifies captured Hinkal chain and token data against two public BNB observations. USDC metadata matched. A synthetic credit can unlock one order only. A second order stays closed. The hardware claim differs from the reference, so live payments remain disabled. No mainnet payment was made.
 
-## Judge walkthrough · 26 December 2026
+## Trial notes · 26 December 2026
 
 **Check signed lists** verifies the saved Hinkal chain and token responses, compares BNB metadata from two providers and decodes a synthetic credit. Repeating the same credit issues one pass. Missing proof issues none. The hardware claim still differs from the reference. Live payment stays disabled. No mainnet settlement occurred.
 
-[Open the interactive check](https://deliver-once-kyuminkim.vercel.app/) · [Watch the new pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
 [Interactive demo](https://deliver-once-kyuminkim.vercel.app/) · [English pitch](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/deliver-once/blob/c52fa49299b1c9a40f5e1ed299898b7ad262fe0c/server/hinkal.ts) · [Release checks](deployments/release.json)
 
@@ -92,7 +100,7 @@ Before handling real money, implement an authenticated merchant deployment and s
 
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
 
-The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
+The historical release record describes an earlier build. For current file hashes use the [walkthrough manifest](deployments/walkthrough.json).
 
 ## Check the signed lists, then a simulated payout
 

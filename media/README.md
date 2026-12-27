@@ -1,23 +1,14 @@
-# English walkthrough
+# Deliver Once · English product demo
 
-[Watch on the public site](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Transcript](script.en.md) · [Subtitles](captions.en.srt) · [Technical review](qc.json)
+[Watch the 02:15 film](https://deliver-once-kyuminkim.vercel.app/pitch.mp4) · [Open the app](https://deliver-once-kyuminkim.vercel.app/) · [Transcript](script.en.md) · [Subtitles](captions.en.srt)
 
-The English narration is synthetic speech from OpenAI Sound. This cut shows the production build in Chrome. A separate real-clock interaction checks the verification button. Its visible result and elapsed time are in [capture.json](capture.json). The main walkthrough uses a presentation clock. Video dwell times do not measure the network. The English captions are burned into the video. The final MP4 contains the narration. No separate voice source or credential is bundled.
+Recorded asset checks and a simulated checkout. No mainnet payment or settlement.
 
-## Reproduction
+The first 45 seconds show one continuous browser recording. The remaining scenes follow the checks and controls on the live site. The status label describes the source of each result. The last scene gives the site address and starting action. All spoken narration is synthetic English from OpenAI Sound. No background music is used.
 
-Use Node 25, Chrome, FFmpeg with libass and libx264, and ffprobe. Optional native installers in editor target Apple silicon. Other environments can set FFMPEG and FFPROBE to absolute executable paths. From the repository root, install dependencies and run quality control.
+The recording log is in [capture.json](capture.json). See [timeline.json](timeline.json) for the chapter boundaries and [qc.json](qc.json) for the export checks. The original raw capture and private speech files stay with the editor. For a new cut, supply the matching capture, script and narration inputs to the [render script](editor/r24/render.py) and run `python3 media/editor/r24/render.py 9` with FILM_WORK, FFMPEG, FFPROBE and FONTDIR set for the editing environment. Earlier editing sources document earlier editions.
 
-```sh
-cd media/editor
-npm ci
-node qc.mjs ../timeline.json
-```
 
-Work on a copy. The renderer replaces media outputs. From that same directory, run the following command for a silent take, or append a path to an authorized narration WAV.
+## Source editions
 
-```sh
-node render.mjs ../timeline.json https://deliver-once-kyuminkim.vercel.app/
-```
-
-The public replay can change. Use the recorded revision when matching historic UI states. Inspect the new frames, narration and labels before publishing any new cut.
+The current edit uses [render.py](editor/r24/render.py). The JavaScript tools directly under `editor/` belong to the earlier recording. For those tools and the matching timeline, use the [previous revision](https://github.com/openai-lover/deliver-once/tree/52eafbc89b4e9e9ff9d9021d5eef653a4ce3cc2e/media). The earlier screen captures in `editor/previous/review/` are archival only.

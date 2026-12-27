@@ -1,214 +1,115 @@
 {
-  "title": "Deliver Once | A report checkout",
+  "title": "Deliver Once",
+  "sponsor": "Hinkal",
   "duration": 135,
-  "viewport": [
-    1440,
-    720
+  "fps": 30,
+  "url": "https://deliver-once-kyuminkim.vercel.app/",
+  "chapters": [
+    {
+      "start": 0,
+      "end": 9,
+      "heading": "Did the reader pay twice?",
+      "evidence": "Simulated checkout",
+      "caption": "A reader pays for one book in two parts. How many passes should the shop issue?"
+    },
+    {
+      "start": 9,
+      "end": 18,
+      "heading": "A repeat notice",
+      "evidence": "Simulated checkout",
+      "caption": "The same payout notice arrives again. The reader keeps one pass."
+    },
+    {
+      "start": 18,
+      "end": 27,
+      "heading": "A second payment",
+      "evidence": "Simulated checkout",
+      "caption": "A third deposit pays for the whole book again. This time the shop has extra money."
+    },
+    {
+      "start": 27,
+      "end": 36,
+      "heading": "Three deposits, two payouts",
+      "evidence": "Simulated checkout",
+      "caption": "The first two deposits settled together. The third produced a separate credit."
+    },
+    {
+      "start": 36,
+      "end": 45,
+      "heading": "One pass, one review",
+      "evidence": "Simulated checkout",
+      "caption": "The shop flags the extra payment for review. It does not issue another pass."
+    },
+    {
+      "start": 45,
+      "end": 54,
+      "heading": "A notice without a receipt",
+      "evidence": "Missing receipt test",
+      "caption": "Remove the receipt. A message saying the order was paid cannot unlock the book."
+    },
+    {
+      "start": 54,
+      "end": 63,
+      "heading": "Restore the credit",
+      "evidence": "Simulated checkout",
+      "caption": "The shop matches the payout to a confirmed credit. Now the book opens."
+    },
+    {
+      "start": 63,
+      "end": 72,
+      "heading": "Check the signed lists",
+      "evidence": "Saved Hinkal data",
+      "caption": "Hinkal’s signed lists pass. Reusing one test credit on a second order fails."
+    },
+    {
+      "start": 72,
+      "end": 81,
+      "heading": "What the shop checks",
+      "evidence": "Design review",
+      "caption": "Hinkal supplies the payout record in this design. The shop decides when to deliver."
+    },
+    {
+      "start": 81,
+      "end": 90,
+      "heading": "Why payments are off",
+      "evidence": "Saved hardware check",
+      "caption": "The hardware report differed from the reference. We kept live payments disabled."
+    },
+    {
+      "start": 90,
+      "end": 99,
+      "heading": "Two independent reads",
+      "evidence": "Saved BNB records",
+      "caption": "Two nodes agreed on the token details. We made no mainnet payment."
+    },
+    {
+      "start": 99,
+      "end": 108,
+      "heading": "What remains visible",
+      "evidence": "Privacy limits",
+      "caption": "Both services see the order. Timing can still give other observers clues."
+    },
+    {
+      "start": 108,
+      "end": 117,
+      "heading": "One event arrives twice",
+      "evidence": "Simulated checkout",
+      "caption": "Watch all four totals as the same notice returns. None of them changes."
+    },
+    {
+      "start": 117,
+      "end": 126,
+      "heading": "A second credit",
+      "evidence": "Simulated checkout",
+      "caption": "Now add a separate test payment. The review count rises. Access stays the same."
+    },
+    {
+      "start": 126,
+      "end": 135,
+      "heading": "Open the book",
+      "evidence": "Interactive demo",
+      "caption": "Choose Replay this order. Can you spot the moment the reader pays twice?"
+    }
   ],
-  "replayHz": 2,
-  "thumb": 52,
-  "actions": [
-    [
-      0.35,
-      "click",
-      "[data-run]"
-    ],
-    [
-      45,
-      "click",
-      "[data-evidence]"
-    ],
-    [
-      65,
-      "click",
-      "[data-close]"
-    ],
-    [
-      66,
-      "click",
-      "[data-fault]"
-    ],
-    [
-      79,
-      "click",
-      "[data-fault]"
-    ],
-    [
-      84,
-      "click",
-      "[data-next]"
-    ],
-    [
-      85.8,
-      "click",
-      "[data-evidence]"
-    ],
-    [
-      90.8,
-      "click",
-      "[data-close]"
-    ],
-    [
-      91,
-      "click",
-      "[data-next]"
-    ],
-    [
-      102,
-      "click",
-      "[data-evidence]"
-    ],
-    [
-      119,
-      "click",
-      "[data-close]"
-    ]
-  ],
-  "checks": [
-    2,
-    42,
-    48,
-    52,
-    62,
-    64,
-    134
-  ],
-  "captions": [
-    [
-      0,
-      4,
-      "A direct transfer links the reader and the store."
-    ],
-    [
-      4,
-      8,
-      "This simulation shows how Hinkal separates the two wallets."
-    ],
-    [
-      8,
-      13,
-      "Our reader makes two deposits toward a single report order."
-    ],
-    [
-      13,
-      17,
-      "They settle together. The store issues one access pass."
-    ],
-    [
-      17,
-      22,
-      "Now the store checks the exact same payment record again."
-    ],
-    [
-      22,
-      27,
-      "Watch the receipt. All four totals stay exactly the same."
-    ],
-    [
-      27,
-      32,
-      "A third deposit funds a second full payout to the store."
-    ],
-    [
-      32,
-      38,
-      "The merchant now has two credits against one order."
-    ],
-    [
-      38,
-      45,
-      "We open an overpayment review and keep just one access pass."
-    ],
-    [
-      45.12,
-      49.85,
-      "We verified two signed lists from Hinkal."
-    ],
-    [
-      50.12,
-      54.85,
-      "Two nodes confirmed the listed token on BNB Chain."
-    ],
-    [
-      55.12,
-      59.85,
-      "Trying the same test credit on another order fails."
-    ],
-    [
-      60.12,
-      64.85,
-      "A hardware check still blocks payments. No funds moved."
-    ],
-    [
-      65,
-      71,
-      "In the simulation, remove the receipt that proves the credit."
-    ],
-    [
-      71,
-      76,
-      "The deposits are still visible, yet access stays closed."
-    ],
-    [
-      76,
-      81,
-      "Restore the receipt and one matched payout grants a pass."
-    ],
-    [
-      81,
-      86,
-      "The store counts confirmed credits, even when status updates repeat."
-    ],
-    [
-      86,
-      92,
-      "Returning excess funds does not create a second merchant payout."
-    ],
-    [
-      92,
-      97,
-      "This example does include a second full credit to the store."
-    ],
-    [
-      97,
-      102,
-      "That is why the review count rises while access stays unchanged."
-    ],
-    [
-      102,
-      108,
-      "A separate device key protects each order in our local ledger."
-    ],
-    [
-      108,
-      114,
-      "Knowing the order number alone cannot unlock the report."
-    ],
-    [
-      114,
-      119,
-      "The merchant and the provider can still observe payment details."
-    ],
-    [
-      119,
-      125,
-      "Hinkal handles the payment route. The shop manages access."
-    ],
-    [
-      125,
-      130,
-      "Timing and amounts can still give an outside observer clues."
-    ],
-    [
-      130,
-      135,
-      "Try Replay this order, then remove the receipt proof yourself."
-    ]
-  ],
-  "website": "deliver-once-kyuminkim.vercel.app",
-  "verification": [
-    44.75,
-    65,
-    "18 decimals match both nodes"
-  ]
+  "action": "Replay this order"
 }

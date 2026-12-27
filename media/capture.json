@@ -1,77 +1,119 @@
 {
-  "version": "159.0.8154.113",
-  "viewport": [
-    1440,
-    720
-  ],
-  "duration": 135,
-  "sourceFrames": 273,
-  "verification": {
-    "start": 44.75,
-    "end": 65,
-    "measuredClickMs": 32,
-    "text": "BNB USDC · 18 decimals match both nodes · 1 sample pass · Second order blocked.",
-    "second": "",
-    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
-  },
-  "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",
-  "replayHz": 2,
+  "timingNotes": [],
+  "origin": "https://deliver-once-kyuminkim.vercel.app",
+  "seconds": 135,
+  "width": 1440,
+  "height": 810,
+  "fps": 30,
+  "frameCount": 4050,
+  "start": "2026-12-27T12:02:53.797Z",
+  "ok": true,
+  "errors": [],
+  "sourceSHA256": "d4c903596b2e62ba96780c4f0c00c5dd268515350c5823b7fefd661be71b9129",
   "actions": [
     {
-      "at": 0.35,
-      "op": "click",
-      "completed": 0.35
+      "at": 4228,
+      "action": "[data-run]",
+      "x": 837,
+      "y": 546
     },
     {
-      "at": 45,
-      "op": "click",
-      "completed": 45
+      "at": 46009,
+      "action": "footer summary",
+      "x": 1231,
+      "y": 768
     },
     {
-      "at": 65,
-      "op": "click",
-      "completed": 65
+      "at": 47946,
+      "action": "[data-fault]",
+      "x": 1003,
+      "y": 469
     },
     {
-      "at": 66,
-      "op": "click",
-      "completed": 66
+      "at": 54950,
+      "action": "footer summary",
+      "x": 1231,
+      "y": 768
     },
     {
-      "at": 79,
-      "op": "click",
-      "completed": 79
+      "at": 56351,
+      "action": "[data-fault]",
+      "x": 1003,
+      "y": 469
     },
     {
-      "at": 84,
-      "op": "click",
-      "completed": 84
+      "at": 64804,
+      "action": "[data-verify-now]",
+      "x": 1215,
+      "y": 43
     },
     {
-      "at": 85.8,
-      "op": "click",
-      "completed": 85.8
+      "at": 71609,
+      "action": "escape"
     },
     {
-      "at": 90.8,
-      "op": "click",
-      "completed": 90.8
+      "at": 73281,
+      "action": "[data-evidence]",
+      "x": 1108,
+      "y": 768
     },
     {
-      "at": 91,
-      "op": "click",
-      "completed": 91
+      "at": 82398,
+      "action": "txt:Hinkal hardware check on hold",
+      "x": 720,
+      "y": 475
     },
     {
-      "at": 102,
-      "op": "click",
-      "completed": 102
+      "at": 89525,
+      "action": "txt:Hinkal hardware check on hold",
+      "x": 720,
+      "y": 446
     },
     {
-      "at": 119,
-      "op": "click",
-      "completed": 119
+      "at": 91489,
+      "action": "txt:BNB mainnet metadata",
+      "x": 720,
+      "y": 521
+    },
+    {
+      "at": 98874,
+      "action": "txt:BNB mainnet metadata",
+      "x": 720,
+      "y": 482
+    },
+    {
+      "at": 100943,
+      "action": "txt:Access and privacy limits",
+      "x": 720,
+      "y": 568
+    },
+    {
+      "at": 107203,
+      "action": "escape"
+    },
+    {
+      "at": 108905,
+      "action": "footer summary",
+      "x": 1231,
+      "y": 768
+    },
+    {
+      "at": 110250,
+      "action": "[data-repeat-notice]",
+      "x": 1010,
+      "y": 521
+    },
+    {
+      "at": 118440,
+      "action": "[data-next]",
+      "x": 933,
+      "y": 587
+    },
+    {
+      "at": 128084,
+      "action": "[data-restart]",
+      "x": 896,
+      "y": 548
     }
-  ],
-  "scriptErrors": []
+  ]
 }

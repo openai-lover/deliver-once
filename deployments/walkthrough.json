@@ -1,13 +1,13 @@
 {
-  "previousRevision": "db6d936fbd2a8f7bb8abd3353d208243d4862461",
-  "scope": "Illustrated replay with step controls. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
+  "previousRevision": "52eafbc89b4e9e9ff9d9021d5eef653a4ce3cc2e",
+  "scope": "English walkthrough of the interactive public build. The UI and verification routines are unchanged. Filming does not imply a new settlement, wallet interaction or user study.",
   "tests": 19,
   "version": "2026-12-27",
   "sourceFiles": {
     "deployments/web.tar.gz": "88b07769c32034c9a6c26e01c59908c21ea7c82afa00994f51ec8b689fe37644",
-    "media/pitch.mp4": "ad060bdd48020e27d2d82c61609d4ef52ee55de9aab98c5e7b9babc8553ee464",
-    "media/captions.en.srt": "64b6a7d6a66e08d152f899619ce7e2f16a55827ffdf4f60b7e5de9069ffd1d8c",
-    "media/thumbnail.png": "f16bd749b946a77876ccaac5692a668e9cb77f1871545e4b6bb52c5d4b318f6c"
+    "media/pitch.mp4": "981aa0396ad9dcb44548dc1749ccff0e5625bb53b6dc67bf54d70c2dba84d50e",
+    "media/captions.en.srt": "a57327f5a5c9776647914debd53f648972c152c1fbdf4270d03cfd70dcdad4d9",
+    "media/thumbnail.png": "4656c92f9ddcf496331737dc82fe8f85b5046dcd37b28bb59b86c1b653e9ea32"
   },
   "assets": {
     "assets/index-BUIlXlY2.js": "3ccd84a3f91dd1133a9be159c8ff84d134ac146a43a901748238387d1b4ddb81",
@@ -18,12 +18,10 @@
   },
   "duration": 135,
   "verification": {
-    "start": 44.75,
-    "end": 65,
-    "measuredClickMs": 32,
-    "text": "BNB USDC · 18 decimals match both nodes · 1 sample pass · Second order blocked.",
-    "second": "",
-    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+    "capture": "media/capture.json",
+    "quality": "media/qc.json",
+    "timeline": "media/timeline.json",
+    "scope": "Screen recordings combine example inputs with the checks identified in each chapter. Playback time is not network latency."
   },
   "interfaceChecks": {
     "environment": "Local production build in Chrome. Public read-only data where applicable.",

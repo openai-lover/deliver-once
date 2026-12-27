@@ -1,128 +1,74 @@
 1
-00:00:00,000 --> 00:00:04,000
-A direct transfer links
-the reader and the store.
+00:00:00,180 --> 00:00:08,840
+A reader pays for one book in two parts.
+How many passes should the shop issue?
 
 2
-00:00:04,000 --> 00:00:08,000
-This simulation shows how Hinkal
-separates the two wallets.
+00:00:09,180 --> 00:00:17,840
+The same payout notice arrives again.
+The reader keeps one pass.
 
 3
-00:00:08,000 --> 00:00:13,000
-Our reader makes two deposits
-toward a single report order.
+00:00:18,180 --> 00:00:26,840
+A third deposit pays for the whole book
+again. This time the shop has extra money.
 
 4
-00:00:13,000 --> 00:00:17,000
-They settle together. The
-store issues one access pass.
+00:00:27,180 --> 00:00:35,840
+The first two deposits settled together.
+The third produced a separate credit.
 
 5
-00:00:17,000 --> 00:00:22,000
-Now the store checks the exact
-same payment record again.
+00:00:36,180 --> 00:00:44,840
+The shop flags the extra payment for
+review. It does not issue another pass.
 
 6
-00:00:22,000 --> 00:00:27,000
-Watch the receipt. All four
-totals stay exactly the same.
+00:00:45,180 --> 00:00:53,840
+Remove the receipt. A message saying
+the order was paid cannot unlock the book.
 
 7
-00:00:27,000 --> 00:00:32,000
-A third deposit funds a second
-full payout to the store.
+00:00:54,180 --> 00:01:02,840
+The shop matches the payout
+to a confirmed credit. Now the book opens.
 
 8
-00:00:32,000 --> 00:00:38,000
-The merchant now has two
-credits against one order.
+00:01:03,180 --> 00:01:11,840
+Hinkal’s signed lists pass. Reusing
+one test credit on a second order fails.
 
 9
-00:00:38,000 --> 00:00:45,000
-We open an overpayment review
-and keep just one access pass.
+00:01:12,180 --> 00:01:20,840
+Hinkal supplies the payout record in this
+design. The shop decides when to deliver.
 
 10
-00:00:45,120 --> 00:00:49,850
-We verified two signed lists from Hinkal.
+00:01:21,180 --> 00:01:29,840
+The hardware report differed from the
+reference. We kept live payments disabled.
 
 11
-00:00:50,120 --> 00:00:54,850
-Two nodes confirmed the
-listed token on BNB Chain.
+00:01:30,180 --> 00:01:38,840
+Two nodes agreed on the token details.
+We made no mainnet payment.
 
 12
-00:00:55,120 --> 00:00:59,850
-Trying the same test credit
-on another order fails.
+00:01:39,180 --> 00:01:47,840
+Both services see the order. Timing
+can still give other observers clues.
 
 13
-00:01:00,120 --> 00:01:04,850
-A hardware check still blocks
-payments. No funds moved.
+00:01:48,180 --> 00:01:56,840
+Watch all four totals as the same notice
+returns. None of them changes.
 
 14
-00:01:05,000 --> 00:01:11,000
-In the simulation, remove the
-receipt that proves the credit.
+00:01:57,180 --> 00:02:05,840
+Now add a separate test payment. The
+review count rises. Access stays the same.
 
 15
-00:01:11,000 --> 00:01:16,000
-The deposits are still visible,
-yet access stays closed.
-
-16
-00:01:16,000 --> 00:01:21,000
-Restore the receipt and one
-matched payout grants a pass.
-
-17
-00:01:21,000 --> 00:01:26,000
-The store counts confirmed credits,
-even when status updates repeat.
-
-18
-00:01:26,000 --> 00:01:32,000
-Returning excess funds does not
-create a second merchant payout.
-
-19
-00:01:32,000 --> 00:01:37,000
-This example does include a
-second full credit to the store.
-
-20
-00:01:37,000 --> 00:01:42,000
-That is why the review count rises
-while access stays unchanged.
-
-21
-00:01:42,000 --> 00:01:48,000
-A separate device key protects
-each order in our local ledger.
-
-22
-00:01:48,000 --> 00:01:54,000
-Knowing the order number alone
-cannot unlock the report.
-
-23
-00:01:54,000 --> 00:01:59,000
-The merchant and the provider can
-still observe payment details.
-
-24
-00:01:59,000 --> 00:02:05,000
-Hinkal handles the payment
-route. The shop manages access.
-
-25
-00:02:05,000 --> 00:02:10,000
-Timing and amounts can still
-give an outside observer clues.
-
-26
-00:02:10,000 --> 00:02:15,000
-Try Replay this order, then
-remove the receipt proof yourself.
+00:02:06,180 --> 00:02:14,840
+Choose Replay this order. Can you
+spot the moment the reader pays twice?
