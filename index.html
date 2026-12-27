@@ -1,38 +1,41 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f4f0e6"><title>Deliver Once · A report checkout</title></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#eaf3f1"><title>Deliver Once · A report checkout</title></head>
 <body>
-<header><div class="brand"><svg width="33" height="31" viewBox="0 0 34 31" aria-hidden="true"><path fill="currentColor" d="M1 8 17 0l16 8v15l-16 8-16-8z"/><path fill="none" stroke="#f4f0e6" stroke-width="2" d="M1 8l16 8 16-8M17 16v15M9 4l16 8v5"/></svg>Deliver Once</div>
-<button data-evidence>Inspect evidence</button></header>
+<header><div class="brand"><svg width="33" height="31" viewBox="0 0 34 31" aria-hidden="true"><path fill="currentColor" d="M1 8 17 0l16 8v15l-16 8-16-8z"/><path fill="none" stroke="#eaf3f1" stroke-width="2" d="M1 8l16 8 16-8M17 16v15M9 4l16 8v5"/></svg>Deliver Once</div>
+
+<button data-verify-now aria-controls="decision">Check signed lists</button></header>
 <main>
-<div class="intro"><div><h1>Two deposits. How many passes?</h1><p>Simulated edge cases <span>•</span> No mainnet payment</p></div>
-<button data-run>Replay this order</button></div>
-<div class="seal">
-<button data-verify-now aria-controls="decision">Check signed lists</button>
-<div id="decision"><small>Hinkal · 26 Dec 2026 snapshot · Hardware on hold</small>
-<div data-verify-result role="status"></div><p>Match BNB token details, then try the same test credit on two orders.</p></div>
-</div>
-<div class="desk">
-<section class="routes" aria-label="Public payment paths">
-<div class="book-row">
-<button class="book" aria-label="Open the free sample report">
-<div class="inside">Field notes<br><em>01</em></div>
-<div class="cover"><small>Field notes &nbsp; / &nbsp; 01</small><strong>Reading<br>the tide</strong><svg viewBox="0 0 160 86" aria-hidden="true"></svg></div>
-</button>
-<div><h2>Reading the tide</h2><p>A digital field report</p><button class="sample">Read free sample</button></div>
-</div>
+<section class="spread">
+<div class="display">
+<button class="book" aria-label="Open the free sample of Reading the tide">
+<span class="ticket">Reading the tide <strong>1 pass</strong><span>Simulated access</span></span>
+<span class="inside">Field notes<br><em>01</em></span>
+<span class="cover"><small>Field notes &nbsp; / &nbsp; 01</small>
+<strong>Reading<br>the tide</strong><span class="sun"></span>
+<svg viewBox="0 0 160 86" aria-hidden="true"></svg></span></button>
+<button class="sample">Read free sample</button></div>
+<div class="receipt">
+<div class="outcome" aria-live="polite"><h1></h1><p></p></div>
+<dl aria-label="Simulated merchant receipt"><div><dt>Deposits</dt><dd>0</dd></div><div><dt>Payouts</dt><dd>0</dd></div><div><dt>Passes</dt><dd>0</dd></div><div class="review"><dt>Review</dt><dd>0</dd></div></dl>
+<div class="play"><button data-run>Replay this order</button><button data-next>Next step</button></div>
+</div></section>
+<footer><span>Hinkal · Simulated checkout. No mainnet payment.</span>
+<button data-evidence>Evidence</button>
+<details><summary>Checkout tools</summary>
+<div class="tools"><button data-restart>Restart</button><button data-fault>Remove receipt proof</button>
 <h3>What the public can see</h3>
 <div class="route"><span>Reader</span><div class="track"><b>Direct transfer</b></div><span>Store</span></div>
 <div class="route private"><span>Reader</span><div class="track"><b>Hinkal</b></div><span>Store</span></div>
 <p class="fine">The Hinkal design removes the direct transfer line. Timing and amounts can still give clues.</p>
-</section>
-<section class="receipt" aria-label="Simulated merchant receipt">
-<div class="bill"><h2>Merchant receipt</h2><small>Simulation</small></div>
-<dl><div><dt>Deposits</dt><dd>0</dd></div><div><dt>Settled payouts</dt><dd>0</dd></div><div><dt>Access passes</dt><dd>0</dd></div><div class="review"><dt>Review</dt><dd>0</dd></div></dl>
-<div class="outcome" aria-live="polite"><h3></h3><p></p></div>
-</section></div>
-<footer><div><button data-next>Next step</button><button data-restart>Restart</button></div><button data-fault>Remove receipt proof</button></footer>
+
+</div></details></footer>
 </main>
+<dialog class="seal" id="decision"><div class="bill"><h2>Hinkal signed lists</h2><button data-dismiss>Close</button></div>
+<p>Match BNB token details, then try one sample credit on two orders.</p>
+<div data-verify-result role="status"></div>
+<small>Snapshot from 26 Dec 2026. Hardware check on hold. No payment was verified.</small>
+</dialog>
 <dialog class="evidence"><div class="bill"><h2>Evidence</h2><button data-close>Close</button></div><div id="evidence"></div></dialog>
 <dialog class="report"><div class="bill"><h2>Reading the tide</h2><button id="done">Close</button></div>
 <p>Free field notes, issue 01</p><h3>Follow the waterline</h3><p>Choose a fixed detail beside the water, such as a painted stripe on a pier. From dry land, sketch the waterline against it. Return later to sketch it again. The gap shows how far the level has moved between visits.</p>

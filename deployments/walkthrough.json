@@ -1,18 +1,18 @@
 {
-  "previousRevision": "757508d01fcb4b1d6828884f48f584fc7781763a",
-  "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "previousRevision": "0733db36754b11cab461230d481b416e8d71eaa9",
+  "scope": "Interactive UI update. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
   "tests": 19,
-  "version": "2026-12-26",
+  "version": "2026-12-27",
   "sourceFiles": {
-    "deployments/web.tar.gz": "07c04681234d4a2f03aefc74049653a0ac727a4ce26a4dc8fbbacbbdf9e1067d",
+    "deployments/web.tar.gz": "53a90793b62516426fa95cb84fa48715101965468aeb17e57ae8779931a1b255",
     "media/pitch.mp4": "ad060bdd48020e27d2d82c61609d4ef52ee55de9aab98c5e7b9babc8553ee464",
     "media/captions.en.srt": "64b6a7d6a66e08d152f899619ce7e2f16a55827ffdf4f60b7e5de9069ffd1d8c",
     "media/thumbnail.png": "f16bd749b946a77876ccaac5692a668e9cb77f1871545e4b6bb52c5d4b318f6c"
   },
   "assets": {
-    "assets/index-BMW6REaJ.js": "618ce47fb50850cf87e6995862a2be224304de3860667e07bd6a756ce49edb9f",
-    "assets/index-BXj8Jd09.css": "12d081c00530142293fd59974a943488e5f0ef768f74310a12c5dec3273f62aa",
-    "index.html": "3a307c7969cb5378d221016335783ec7cd8eb8602d5af77cf550b1042d48fe26"
+    "assets/index-BfwNOhcq.css": "aa51e6ddc65cec2b543852b2a976ce0564628fabdc240a91257d23128d29594d",
+    "assets/index-M2P32cp1.js": "40e335f431f6fd74f7d77f8f3853dea83649cb306e8ed9821391d52a2256ec39",
+    "index.html": "abb0706ac45e1813f329e68d8f52d36f1ffbd3c86a6e612ad627b62966e667fa"
   },
   "duration": 135,
   "verification": {
@@ -22,5 +22,15 @@
     "text": "BNB USDC · 18 decimals match both nodes · 1 sample pass · Second order blocked.",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  },
+  "interfaceChecks": {
+    "environment": "Local production build in Chrome. Public read-only data where applicable.",
+    "viewportWidths": [
+      1440,
+      390,
+      320,
+      1024
+    ],
+    "checked": "First screen, example replay, and desktop verification. No horizontal page overflow observed."
   }
 }

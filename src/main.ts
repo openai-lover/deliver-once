@@ -5,23 +5,25 @@ import measured from '../evidence/public/attestation.json'
 const q=(s:string)=>document.querySelector<HTMLElement>(s)!
 const evidence=document.querySelector<HTMLDialogElement>('.evidence')!
 const report=document.querySelector<HTMLDialogElement>('.report')!
-for(let row=0;row<18;row++){
+for(let row=0;row<25;row++){
  const path=document.createElementNS('http://www.w3.org/2000/svg','path')
- const y=row*4.6+8
+ const y=row*3.9+8
  path.setAttribute('d','M-2 '+y+' C45 '+(y-55+row*2)+' 100 '+(y+31-row*3)+' 165 '+(y-13))
  q('.cover svg').append(path)
 }
-const headlines=['Waiting for settlement','One payout. One pass.','Same update. No new pass.','One pass. Review the extra payment.','No receipt. No pass.']
-const details=['The store uses authorized Hinkal records to match each payout.','Two deposits funded one confirmed credit in this example.','Rechecking the same credit leaves all four totals unchanged.','A second full credit needs review. No automatic refund.','A paid-out status alone cannot confirm what the store received.']
-const clock=[0,8000,17000,27000]
+const headlines=['Two deposits. How many passes?','One payout. One pass.','Same update. No new pass.','One pass. Review the extra payment.','No receipt. No pass.']
+const details=['The reader paid in two parts. When should the store unlock the report?','Two deposits funded one confirmed credit in this example.','Rechecking the same credit leaves all four totals unchanged.','A second full credit needs review. No automatic refund.','A paid-out status alone cannot confirm what the store received.']
+const clock=[0,3500,8000,12500]
 let step=0,playing=false,timer=0
 function paint(){
  const totals=count(order,runs[step])
  document.querySelectorAll('dd').forEach((d,i)=>d.textContent=String(totals[i]))
  q('.book').classList.toggle('granted',totals[2]>0)
  q('.receipt').classList.toggle('warning',totals[3]>0||step===4)
- q('.outcome h3').textContent=headlines[step]
- q('.outcome p').textContent=details[step]
+ document.body.dataset.phase=String(step)
+ q('[data-next]').hidden=step===0&&!playing
+ q('.outcome h1').textContent=step===0&&playing?'Waiting for settlement.':headlines[step]
+ q('.outcome p').textContent=step===0&&playing?'The store checks the payout against the order.':details[step]
  q('[data-run]').textContent=playing?'Pause':step===1||step===2?'Resume':'Replay this order'
  q('[data-fault]').textContent=step===4?'Restore receipt proof':'Remove receipt proof'
  q('[data-next]').textContent=step>=3?'First step':'Next step'
@@ -60,9 +62,13 @@ paint()
 import {orderControl} from './check-chain.ts'
 const inspect=document.querySelector<HTMLButtonElement>('[data-verify-now]')!
 const result=q('[data-verify-result]')
+const seal=document.querySelector<HTMLDialogElement>('#decision')!
+q('[data-dismiss]').onclick=()=>seal.close()
 inspect.onclick=async()=>{
+ pause();paint()
+ seal.showModal()
  inspect.disabled=true
- result.textContent=''
+ result.textContent='Checking signatures…'
  result.removeAttribute('data-error')
  result.dataset.state='checking'
  try{
@@ -75,3 +81,19 @@ inspect.onclick=async()=>{
   result.textContent='Check incomplete. Payment remains on hold.'
  }finally{inspect.disabled=false}
 }
+
+
+const tools=document.querySelector('details')!
+function closeTools(){
+ tools.open=false
+ tools.querySelector('summary')!.focus({preventScroll:true})
+}
+tools.addEventListener('click',event=>{
+ if(event.target instanceof Element&&event.target.closest('button'))closeTools()
+})
+document.addEventListener('click',event=>{
+ if(tools.open&&event.target instanceof Node&&!tools.contains(event.target))tools.open=false
+})
+document.addEventListener('keydown',event=>{
+ if(event.key==='Escape'&&tools.open)closeTools()
+})

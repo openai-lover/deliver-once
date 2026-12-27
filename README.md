@@ -1,5 +1,11 @@
 # Deliver Once
 
+## Interactive edition
+
+Replay the order to watch the digital pass. Check signed lists verifies saved asset details. The checkout is simulated and no mainnet payment occurs.
+
+[Open the updated app](https://deliver-once-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+
 ## Current browser check
 
 Check signed list verifies captured Hinkal chain and token data against two public BNB observations. USDC metadata matched. A synthetic credit can unlock one order only. A second order stays closed. The hardware claim differs from the reference, so live payments remain disabled. No mainnet payment was made.
