@@ -1,0 +1,6 @@
+/* Lettering stays in the DOM above the original print. */
+.book .cover{background-color:#063a3a;background-image:linear-gradient(90deg,#04192780,#ffffff44 2%,#04172191 4%,transparent 7%),url('/cover.webp');background-size:100% 100%,100% 100%;background-position:center}
+.book .cover .sun,.book .cover svg{display:none}
+.book .cover:after{opacity:.06}
+.book .cover strong{text-shadow:0 1px 3px #032625aa;margin-top:6%}
+.book .cover small{color:#fff7e5}

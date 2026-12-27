@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#eaf3f1"><title>Deliver Once · A report checkout</title></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#eaf3f1"><title>Deliver Once · A report checkout</title><link rel="icon" href="/mark.svg" type="image/svg+xml"></head>
 <body>
 <header><div class="brand"><svg width="33" height="31" viewBox="0 0 34 31" aria-hidden="true"><path fill="currentColor" d="M1 8 17 0l16 8v15l-16 8-16-8z"/><path fill="none" stroke="#eaf3f1" stroke-width="2" d="M1 8l16 8 16-8M17 16v15M9 4l16 8v5"/></svg>Deliver Once</div>
 
@@ -8,36 +8,48 @@
 <main>
 <section class="spread">
 <div class="display">
-<button class="book" aria-label="Open the free sample of Reading the tide">
-<span class="ticket">Reading the tide <strong>1 pass</strong><span>Simulated access</span></span>
-<span class="inside">Field notes<br><em>01</em></span>
+<button class="book" data-book aria-label="Replay this order">
+<span class="ticket" aria-hidden="true">Reading the tide <strong>1 pass</strong><span>Demo access</span></span>
+<span class="inside" aria-hidden="true"></span>
 <span class="cover"><small>Field notes &nbsp; / &nbsp; 01</small>
 <strong>Reading<br>the tide</strong><span class="sun"></span>
 <svg viewBox="0 0 160 86" aria-hidden="true"></svg></span></button>
-<button class="sample">Read free sample</button></div>
+<figure class="routes" aria-label="Public payment paths in this example">
+<div class="route">
+<b>Direct</b><span>Reader</span><span class="line" role="img" aria-label="Public transfer"></span><span>Shop</span>
+</div>
+<div class="route private">
+<b>Hinkal</b><span>Reader</span><span class="line" role="img" aria-label="No direct transfer"><i aria-hidden="true"></i>
+<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+<path d="M6 9V6a4 4 0 0 1 8 0v3"/><rect x="4" y="8" width="12" height="10" rx="2"/><path d="M10 12v3"/>
+</svg></span><span>Shop</span>
+</div></figure></div>
 <div class="receipt">
 <div class="outcome" aria-live="polite"><h1></h1><p></p></div>
 <dl aria-label="Simulated merchant receipt"><div><dt>Deposits</dt><dd>0</dd></div><div><dt>Payouts</dt><dd>0</dd></div><div><dt>Passes</dt><dd>0</dd></div><div class="review"><dt>Review</dt><dd>0</dd></div></dl>
-<div class="play"><button data-run>Replay this order</button><button data-next>Next step</button></div>
+<div class="play">
+<button data-run>Replay this order</button>
+<button data-next>Next step</button>
+<button data-restart>Restart</button>
+</div>
 </div></section>
-<footer><span>Hinkal · Simulated checkout. No mainnet payment.</span>
+<footer><span>Simulated checkout. No money moves.</span>
+<button class="sample" data-sample>Free sample</button>
 <button data-evidence>Evidence</button>
-<details><summary>Checkout tools</summary>
-<div class="tools"><button data-restart>Restart</button><button data-fault>Remove receipt proof</button>
+<details><summary>Try another case</summary>
+<div class="tools"><button data-fault>Remove receipt proof</button><button data-repeat-notice>Repeat the same notice</button>
 <h3>What the public can see</h3>
-<div class="route"><span>Reader</span><div class="track"><b>Direct transfer</b></div><span>Store</span></div>
-<div class="route private"><span>Reader</span><div class="track"><b>Hinkal</b></div><span>Store</span></div>
-<p class="fine">The Hinkal design removes the direct transfer line. Timing and amounts can still give clues.</p>
-
+<p>Direct payment shows a transfer from reader to shop. Hinkal routes it through a separate address. Timing and amounts can still give clues.</p>
+<p>Only the shop uses the payout details to grant access. The provider also sees order information.</p>
 </div></details></footer>
 </main>
-<dialog class="seal" id="decision"><div class="bill"><h2>Hinkal signed lists</h2><button data-dismiss>Close</button></div>
+<dialog class="seal" id="decision" aria-label="Hinkal signed lists"><div class="bill"><h2>Hinkal signed lists</h2><button data-dismiss>Close</button></div>
 <p>Match BNB token details, then try one sample credit on two orders.</p>
 <div data-verify-result role="status"></div>
 <small>Snapshot from 26 Dec 2026. Hardware check on hold. No payment was verified.</small>
 </dialog>
-<dialog class="evidence"><div class="bill"><h2>Evidence</h2><button data-close>Close</button></div><div id="evidence"></div></dialog>
-<dialog class="report"><div class="bill"><h2>Reading the tide</h2><button id="done">Close</button></div>
+<dialog class="evidence" aria-label="Checkout evidence"><div class="bill"><h2>Evidence</h2><button data-close>Close</button></div><div id="evidence"></div></dialog>
+<dialog class="report" aria-label="Reading the tide"><div class="bill"><h2>Reading the tide</h2><button id="done">Close</button></div>
 <p>Free field notes, issue 01</p><h3>Follow the waterline</h3><p>Choose a fixed detail beside the water, such as a painted stripe on a pier. From dry land, sketch the waterline against it. Return later to sketch it again. The gap shows how far the level has moved between visits.</p>
 <h3>Keep a second record</h3><p>Write down the local time, wind direction and wave conditions. A passing wake can move the waterline for an instant. Compare several observations before drawing a conclusion.</p></dialog>
 <script type="module" src="/src/main.ts"></script>

@@ -1,18 +1,20 @@
 {
-  "previousRevision": "0733db36754b11cab461230d481b416e8d71eaa9",
-  "scope": "Interactive UI update. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
+  "previousRevision": "690de9db7d1343ccb8a0e4f22323886d79d3def5",
+  "scope": "Illustrated replay with step controls. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
   "tests": 19,
   "version": "2026-12-27",
   "sourceFiles": {
-    "deployments/web.tar.gz": "53a90793b62516426fa95cb84fa48715101965468aeb17e57ae8779931a1b255",
+    "deployments/web.tar.gz": "3fe96794f1bd53d32a2c0c2354397116c358ca13f2c306686ddc94e94853580f",
     "media/pitch.mp4": "ad060bdd48020e27d2d82c61609d4ef52ee55de9aab98c5e7b9babc8553ee464",
     "media/captions.en.srt": "64b6a7d6a66e08d152f899619ce7e2f16a55827ffdf4f60b7e5de9069ffd1d8c",
     "media/thumbnail.png": "f16bd749b946a77876ccaac5692a668e9cb77f1871545e4b6bb52c5d4b318f6c"
   },
   "assets": {
-    "assets/index-BfwNOhcq.css": "aa51e6ddc65cec2b543852b2a976ce0564628fabdc240a91257d23128d29594d",
-    "assets/index-M2P32cp1.js": "40e335f431f6fd74f7d77f8f3853dea83649cb306e8ed9821391d52a2256ec39",
-    "index.html": "abb0706ac45e1813f329e68d8f52d36f1ffbd3c86a6e612ad627b62966e667fa"
+    "assets/index-Dsz1K3C7.js": "bb51c06922ce32aef8f8f70a3c88d4a606eb152a820ffa8808fa61811b1ee1fd",
+    "assets/index-hiCpIG-I.css": "3e53308ada3445bf48d1cc0ce219f9bde874ad946380acc19221276ff52ec102",
+    "cover.webp": "463617926fb14c9b007664fa60dc144f2523ae16c7db40c1a928e241f4cf74c2",
+    "index.html": "f704a5a726d672ffd2ae4ca8329906f9697681a92f29c2503b9754bc6e229745",
+    "mark.svg": "86c17d4217bb66faff546cdca213b5096f6b25a66f9337524e61aeb6ad9e18e3"
   },
   "duration": 135,
   "verification": {

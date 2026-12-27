@@ -2,9 +2,10 @@
 
 ## Interactive edition
 
-Replay the order to watch the digital pass. Check signed lists verifies saved asset details. The checkout is simulated and no mainnet payment occurs.
+Follow two deposits for one order and try a repeated notice. The checkout is simulated. Check signed lists tests saved asset data. No mainnet payment or settlement is claimed.
 
 [Open the updated app](https://deliver-once-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+
 
 ## Current browser check
 
