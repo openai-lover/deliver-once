@@ -14,7 +14,7 @@ for(let row=0;row<25;row++){
 }
 const headlines=['Two deposits. One order.','One payout. One pass.','Same notice. Same pass.','Paid twice.','No receipt. No pass.']
 const details=[
- 'Hinkal lets the shop confirm payment without a direct transfer between the two wallets.',
+ 'The shop checks Hinkal payouts to tell if you paid in parts or paid twice.',
  'The shop matched two deposits to one payout and gave the reader one pass.',
  'The shop got the same notice again. It counted the payout only once.',
  'A third deposit paid for the book again. The shop flags the extra payment and keeps one pass.',
